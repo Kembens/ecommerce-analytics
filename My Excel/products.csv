@@ -1,0 +1,251 @@
+﻿ProductID,ProductName,Category,Supplier,StandardCost
+P0001,Solace Max 001,Electronics,Nova Supply Co.,213.70
+P0002,Mira Plus 002,Beauty,Apex Supply Co.,778.64
+P0003,Mira Plus 003,Sports,Apex Supply Co.,281.88
+P0004,Pulse Elite 004,Sports,Nexa Supply Co.,626.25
+P0005,Atlas Elite 005,Beauty,Solace Supply Co.,19.43
+P0006,Atlas Max 006,Office,Luma Supply Co.,338.53
+P0007,Vivo Plus 007,Toys,Vertex Supply Co.,319.78
+P0008,Vivo Essential 008,Pet Supplies,Luma Supply Co.,491.42
+P0009,Solace Elite 009,Toys,Nexa Supply Co.,70.10
+P0010,Harbor Series 010,Automotive,Mira Supply Co.,712.17
+P0011,Solace Pro 011,Electronics,Atlas Supply Co.,199.91
+P0012,Apex Pro 012,Toys,Northstar Supply Co.,610.95
+P0013,Northstar Essential 013,Electronics,Northstar Supply Co.,723.87
+P0014,Apex Pro 014,Toys,Northstar Supply Co.,507.88
+P0015,Harbor Plus 015,Automotive,Nova Supply Co.,668.09
+P0016,Pulse Essential 016,Office,Vivo Supply Co.,597.36
+P0017,Apex Essential 017,Pet Supplies,Vivo Supply Co.,323.20
+P0018,Luma Series 018,Fashion,Orion Supply Co.,728.93
+P0019,Harbor Plus 019,Beauty,Harbor Supply Co.,268.76
+P0020,Harbor Series 020,Beauty,Nexa Supply Co.,516.24
+P0021,Orion Plus 021,Pet Supplies,Nova Supply Co.,672.13
+P0022,Nexa Elite 022,Toys,Apex Supply Co.,344.17
+P0023,Nova Series 023,Fashion,Nova Supply Co.,275.98
+P0024,Atlas Elite 024,Automotive,Luma Supply Co.,416.11
+P0025,Nova Elite 025,Sports,Harbor Supply Co.,737.08
+P0026,Northstar Series 026,Toys,Northstar Supply Co.,837.28
+P0027,Vertex Pro 027,Office,Pulse Supply Co.,492.85
+P0028,Mira Series 028,Electronics,Solace Supply Co.,597.01
+P0029,Orion Series 029,Home,Vertex Supply Co.,813.43
+P0030,Everest Plus 030,Toys,Nova Supply Co.,93.20
+P0031,Mira Series 031,Home,Harbor Supply Co.,212.71
+P0032,Nova Series 032,Toys,Nexa Supply Co.,639.47
+P0033,Nova Pro 033,Pet Supplies,Nexa Supply Co.,742.25
+P0034,Luma Essential 034,Home,Solace Supply Co.,772.04
+P0035,Nova Plus 035,Toys,Atlas Supply Co.,376.52
+P0036,Vivo Plus 036,Beauty,Nova Supply Co.,84.96
+P0037,Terra Series 037,Home,Apex Supply Co.,396.81
+P0038,Pulse Pro 038,Toys,Pulse Supply Co.,211.51
+P0039,Apex Series 039,Sports,Apex Supply Co.,265.62
+P0040,Atlas Pro 040,Electronics,Vertex Supply Co.,696.18
+P0041,Nexa Essential 041,Sports,Harbor Supply Co.,72.60
+P0042,Everest Plus 042,Fashion,Vivo Supply Co.,745.69
+P0043,Pulse Pro 043,Toys,Mira Supply Co.,387.76
+P0044,Luma Essential 044,Garden,Nexa Supply Co.,538.48
+P0045,Nova Series 045,Office,Everest Supply Co.,85.24
+P0046,Solace Pro 046,Sports,Mira Supply Co.,306.94
+P0047,Nova Elite 047,Home,Pulse Supply Co.,85.28
+P0048,Atlas Elite 048,Pet Supplies,Apex Supply Co.,865.58
+P0049,Vertex Essential 049,Office,Mira Supply Co.,727.50
+P0050,Solace Plus 050,Garden,Northstar Supply Co.,416.37
+P0051,Northstar Series 051,Automotive,Mira Supply Co.,205.12
+P0052,Vertex Pro 052,Toys,Vertex Supply Co.,840.44
+P0053,Terra Max 053,Pet Supplies,Atlas Supply Co.,313.41
+P0054,Apex Max 054,Toys,Luma Supply Co.,149.08
+P0055,Northstar Plus 055,Fashion,Harbor Supply Co.,509.03
+P0056,Pulse Elite 056,Garden,Vertex Supply Co.,849.68
+P0057,Everest Plus 057,Toys,Orion Supply Co.,8.43
+P0058,Northstar Series 058,Home,Orion Supply Co.,218.12
+P0059,Vertex Essential 059,Fashion,Pulse Supply Co.,844.91
+P0060,Vivo Series 060,Beauty,Harbor Supply Co.,158.12
+P0061,Pulse Plus 061,Automotive,Vertex Supply Co.,106.35
+P0062,Nova Pro 062,Garden,Apex Supply Co.,515.32
+P0063,Vertex Pro 063,Electronics,Vivo Supply Co.,776.35
+P0064,Vivo Series 064,Pet Supplies,Vivo Supply Co.,432.01
+P0065,Mira Elite 065,Sports,Vivo Supply Co.,895.14
+P0066,Mira Elite 066,Toys,Luma Supply Co.,612.86
+P0067,Solace Plus 067,Pet Supplies,Northstar Supply Co.,71.30
+P0068,Luma Elite 068,Pet Supplies,Orion Supply Co.,893.58
+P0069,Northstar Pro 069,Electronics,Pulse Supply Co.,370.07
+P0070,Luma Max 070,Electronics,Mira Supply Co.,262.23
+P0071,Vivo Max 071,Fashion,Harbor Supply Co.,504.30
+P0072,Everest Max 072,Garden,Terra Supply Co.,277.36
+P0073,Orion Series 073,Home,Pulse Supply Co.,82.38
+P0074,Apex Series 074,Automotive,Apex Supply Co.,6.28
+P0075,Harbor Elite 075,Electronics,Nova Supply Co.,407.38
+P0076,Luma Max 076,Electronics,Orion Supply Co.,753.99
+P0077,Vivo Max 077,Sports,Mira Supply Co.,517.22
+P0078,Luma Series 078,Beauty,Vertex Supply Co.,899.29
+P0079,Mira Elite 079,Electronics,Mira Supply Co.,261.73
+P0080,Northstar Pro 080,Beauty,Luma Supply Co.,256.01
+P0081,Solace Plus 081,Fashion,Northstar Supply Co.,147.98
+P0082,Pulse Essential 082,Home,Harbor Supply Co.,151.84
+P0083,Nova Plus 083,Pet Supplies,Solace Supply Co.,260.24
+P0084,Pulse Series 084,Electronics,Terra Supply Co.,714.59
+P0085,Vivo Pro 085,Toys,Luma Supply Co.,815.65
+P0086,Terra Pro 086,Beauty,Northstar Supply Co.,877.70
+P0087,Atlas Elite 087,Sports,Solace Supply Co.,212.90
+P0088,Vertex Essential 088,Automotive,Terra Supply Co.,793.76
+P0089,Nexa Max 089,Sports,Solace Supply Co.,298.79
+P0090,Mira Elite 090,Electronics,Apex Supply Co.,105.99
+P0091,Terra Series 091,Garden,Mira Supply Co.,783.67
+P0092,Vertex Essential 092,Pet Supplies,Solace Supply Co.,574.31
+P0093,Solace Pro 093,Home,Everest Supply Co.,152.43
+P0094,Apex Max 094,Toys,Atlas Supply Co.,389.70
+P0095,Nova Pro 095,Garden,Pulse Supply Co.,262.10
+P0096,Orion Plus 096,Sports,Terra Supply Co.,664.43
+P0097,Apex Pro 097,Beauty,Solace Supply Co.,410.81
+P0098,Solace Essential 098,Beauty,Pulse Supply Co.,890.41
+P0099,Terra Elite 099,Garden,Atlas Supply Co.,54.00
+P0100,Northstar Series 100,Beauty,Harbor Supply Co.,322.74
+P0101,Terra Essential 101,Sports,Vivo Supply Co.,436.30
+P0102,Mira Series 102,Garden,Terra Supply Co.,455.30
+P0103,Mira Pro 103,Sports,Atlas Supply Co.,287.76
+P0104,Northstar Max 104,Toys,Mira Supply Co.,657.67
+P0105,Terra Max 105,Pet Supplies,Orion Supply Co.,787.90
+P0106,Vertex Elite 106,Automotive,Vertex Supply Co.,845.15
+P0107,Nova Elite 107,Toys,Apex Supply Co.,725.56
+P0108,Nova Max 108,Toys,Atlas Supply Co.,766.27
+P0109,Harbor Plus 109,Beauty,Vivo Supply Co.,497.74
+P0110,Solace Plus 110,Electronics,Luma Supply Co.,744.17
+P0111,Terra Elite 111,Office,Apex Supply Co.,276.64
+P0112,Mira Max 112,Beauty,Harbor Supply Co.,361.64
+P0113,Northstar Series 113,Electronics,Solace Supply Co.,288.64
+P0114,Northstar Series 114,Sports,Solace Supply Co.,423.31
+P0115,Nova Elite 115,Office,Orion Supply Co.,260.59
+P0116,Everest Essential 116,Beauty,Apex Supply Co.,865.64
+P0117,Everest Plus 117,Office,Solace Supply Co.,285.00
+P0118,Apex Plus 118,Office,Pulse Supply Co.,92.75
+P0119,Nova Essential 119,Fashion,Terra Supply Co.,476.50
+P0120,Nova Essential 120,Pet Supplies,Atlas Supply Co.,56.10
+P0121,Vivo Max 121,Fashion,Solace Supply Co.,103.94
+P0122,Apex Elite 122,Electronics,Vivo Supply Co.,201.35
+P0123,Northstar Series 123,Home,Luma Supply Co.,420.59
+P0124,Northstar Series 124,Garden,Vertex Supply Co.,392.76
+P0125,Vertex Pro 125,Automotive,Nova Supply Co.,720.72
+P0126,Apex Series 126,Home,Luma Supply Co.,666.83
+P0127,Vertex Series 127,Garden,Northstar Supply Co.,386.55
+P0128,Apex Plus 128,Electronics,Luma Supply Co.,303.67
+P0129,Pulse Elite 129,Electronics,Orion Supply Co.,288.24
+P0130,Terra Max 130,Sports,Terra Supply Co.,697.73
+P0131,Solace Series 131,Automotive,Nexa Supply Co.,51.60
+P0132,Orion Plus 132,Pet Supplies,Solace Supply Co.,16.48
+P0133,Atlas Plus 133,Office,Harbor Supply Co.,717.01
+P0134,Everest Elite 134,Fashion,Everest Supply Co.,432.05
+P0135,Everest Pro 135,Fashion,Apex Supply Co.,122.14
+P0136,Solace Pro 136,Electronics,Solace Supply Co.,215.83
+P0137,Atlas Essential 137,Fashion,Luma Supply Co.,839.59
+P0138,Orion Max 138,Electronics,Vivo Supply Co.,774.26
+P0139,Nova Elite 139,Office,Nexa Supply Co.,640.26
+P0140,Everest Max 140,Electronics,Solace Supply Co.,436.59
+P0141,Northstar Pro 141,Sports,Mira Supply Co.,470.69
+P0142,Pulse Essential 142,Pet Supplies,Atlas Supply Co.,877.84
+P0143,Terra Elite 143,Toys,Harbor Supply Co.,869.36
+P0144,Apex Essential 144,Beauty,Nexa Supply Co.,197.67
+P0145,Nexa Max 145,Pet Supplies,Nexa Supply Co.,730.94
+P0146,Vertex Elite 146,Pet Supplies,Vertex Supply Co.,181.53
+P0147,Vertex Elite 147,Home,Vertex Supply Co.,196.12
+P0148,Solace Pro 148,Automotive,Luma Supply Co.,610.10
+P0149,Harbor Max 149,Automotive,Vivo Supply Co.,367.48
+P0150,Northstar Series 150,Garden,Atlas Supply Co.,838.73
+P0151,Nova Plus 151,Beauty,Solace Supply Co.,84.66
+P0152,Everest Max 152,Office,Everest Supply Co.,462.82
+P0153,Apex Pro 153,Toys,Everest Supply Co.,827.08
+P0154,Nexa Pro 154,Toys,Atlas Supply Co.,814.18
+P0155,Luma Pro 155,Automotive,Harbor Supply Co.,145.09
+P0156,Pulse Elite 156,Pet Supplies,Vivo Supply Co.,333.14
+P0157,Mira Plus 157,Sports,Apex Supply Co.,559.11
+P0158,Vertex Pro 158,Garden,Everest Supply Co.,147.66
+P0159,Terra Series 159,Electronics,Everest Supply Co.,871.38
+P0160,Everest Series 160,Garden,Atlas Supply Co.,823.70
+P0161,Mira Plus 161,Home,Vivo Supply Co.,154.42
+P0162,Atlas Plus 162,Garden,Vivo Supply Co.,113.43
+P0163,Mira Series 163,Pet Supplies,Vertex Supply Co.,81.44
+P0164,Atlas Elite 164,Office,Vivo Supply Co.,818.95
+P0165,Nexa Pro 165,Pet Supplies,Luma Supply Co.,178.29
+P0166,Vivo Elite 166,Automotive,Nexa Supply Co.,377.58
+P0167,Nova Max 167,Office,Solace Supply Co.,406.72
+P0168,Northstar Pro 168,Fashion,Harbor Supply Co.,541.11
+P0169,Vertex Plus 169,Office,Pulse Supply Co.,69.20
+P0170,Solace Max 170,Garden,Terra Supply Co.,207.95
+P0171,Apex Essential 171,Garden,Orion Supply Co.,838.68
+P0172,Nova Essential 172,Garden,Vertex Supply Co.,818.03
+P0173,Nexa Elite 173,Fashion,Pulse Supply Co.,704.26
+P0174,Solace Elite 174,Automotive,Apex Supply Co.,22.36
+P0175,Atlas Pro 175,Electronics,Nova Supply Co.,297.67
+P0176,Terra Essential 176,Beauty,Apex Supply Co.,567.02
+P0177,Apex Elite 177,Automotive,Luma Supply Co.,251.30
+P0178,Luma Elite 178,Garden,Vivo Supply Co.,819.08
+P0179,Vivo Elite 179,Automotive,Luma Supply Co.,572.33
+P0180,Everest Max 180,Home,Apex Supply Co.,69.36
+P0181,Luma Essential 181,Toys,Terra Supply Co.,818.56
+P0182,Atlas Max 182,Toys,Pulse Supply Co.,862.20
+P0183,Pulse Plus 183,Beauty,Apex Supply Co.,74.55
+P0184,Everest Max 184,Beauty,Atlas Supply Co.,481.46
+P0185,Solace Plus 185,Electronics,Harbor Supply Co.,276.51
+P0186,Vertex Pro 186,Home,Vivo Supply Co.,356.59
+P0187,Harbor Essential 187,Pet Supplies,Luma Supply Co.,165.79
+P0188,Apex Plus 188,Automotive,Solace Supply Co.,522.37
+P0189,Terra Elite 189,Office,Vertex Supply Co.,862.39
+P0190,Northstar Series 190,Office,Atlas Supply Co.,455.25
+P0191,Harbor Pro 191,Pet Supplies,Everest Supply Co.,79.21
+P0192,Atlas Pro 192,Toys,Vertex Supply Co.,559.90
+P0193,Solace Series 193,Pet Supplies,Harbor Supply Co.,309.50
+P0194,Mira Series 194,Automotive,Solace Supply Co.,771.05
+P0195,Everest Elite 195,Home,Nexa Supply Co.,394.04
+P0196,Nova Plus 196,Garden,Nexa Supply Co.,177.59
+P0197,Terra Plus 197,Fashion,Atlas Supply Co.,176.04
+P0198,Mira Essential 198,Garden,Apex Supply Co.,693.04
+P0199,Apex Plus 199,Fashion,Apex Supply Co.,242.70
+P0200,Everest Elite 200,Office,Vertex Supply Co.,691.67
+P0201,Nova Pro 201,Beauty,Vivo Supply Co.,189.27
+P0202,Harbor Plus 202,Automotive,Everest Supply Co.,292.91
+P0203,Harbor Max 203,Garden,Harbor Supply Co.,421.61
+P0204,Mira Series 204,Pet Supplies,Vertex Supply Co.,849.16
+P0205,Harbor Elite 205,Home,Solace Supply Co.,838.90
+P0206,Pulse Series 206,Home,Nova Supply Co.,190.15
+P0207,Nova Max 207,Toys,Nexa Supply Co.,325.61
+P0208,Nova Max 208,Home,Terra Supply Co.,138.71
+P0209,Vertex Series 209,Home,Nexa Supply Co.,461.44
+P0210,Nexa Essential 210,Beauty,Atlas Supply Co.,417.22
+P0211,Nova Max 211,Pet Supplies,Nova Supply Co.,811.18
+P0212,Vivo Pro 212,Office,Atlas Supply Co.,837.35
+P0213,Mira Series 213,Home,Everest Supply Co.,348.29
+P0214,Vertex Plus 214,Office,Northstar Supply Co.,445.11
+P0215,Orion Elite 215,Beauty,Mira Supply Co.,807.13
+P0216,Nexa Elite 216,Home,Vivo Supply Co.,727.00
+P0217,Harbor Essential 217,Automotive,Nova Supply Co.,8.27
+P0218,Everest Series 218,Toys,Atlas Supply Co.,291.45
+P0219,Atlas Elite 219,Garden,Orion Supply Co.,382.49
+P0220,Pulse Elite 220,Automotive,Atlas Supply Co.,210.60
+P0221,Luma Pro 221,Sports,Vertex Supply Co.,183.62
+P0222,Luma Plus 222,Electronics,Vertex Supply Co.,38.82
+P0223,Solace Max 223,Home,Everest Supply Co.,580.82
+P0224,Nova Plus 224,Office,Mira Supply Co.,239.95
+P0225,Nova Plus 225,Electronics,Solace Supply Co.,51.85
+P0226,Pulse Essential 226,Fashion,Northstar Supply Co.,211.73
+P0227,Atlas Essential 227,Home,Pulse Supply Co.,722.71
+P0228,Nova Max 228,Sports,Northstar Supply Co.,767.08
+P0229,Atlas Plus 229,Beauty,Atlas Supply Co.,437.34
+P0230,Pulse Elite 230,Toys,Vertex Supply Co.,377.38
+P0231,Pulse Elite 231,Sports,Everest Supply Co.,880.18
+P0232,Nexa Pro 232,Office,Terra Supply Co.,184.51
+P0233,Nova Plus 233,Beauty,Everest Supply Co.,197.75
+P0234,Solace Series 234,Garden,Harbor Supply Co.,266.22
+P0235,Orion Series 235,Beauty,Harbor Supply Co.,159.62
+P0236,Everest Max 236,Home,Vivo Supply Co.,344.53
+P0237,Apex Plus 237,Electronics,Solace Supply Co.,820.20
+P0238,Nexa Elite 238,Electronics,Atlas Supply Co.,555.74
+P0239,Vertex Pro 239,Office,Luma Supply Co.,373.69
+P0240,Everest Plus 240,Beauty,Northstar Supply Co.,841.30
+P0241,Atlas Essential 241,Sports,Vivo Supply Co.,48.38
+P0242,Terra Pro 242,Office,Nexa Supply Co.,193.20
+P0243,Northstar Elite 243,Toys,Vertex Supply Co.,511.47
+P0244,Orion Plus 244,Office,Mira Supply Co.,555.92
+P0245,Apex Essential 245,Office,Orion Supply Co.,40.40
+P0246,Nexa Essential 246,Garden,Everest Supply Co.,365.72
+P0247,Terra Series 247,Automotive,Everest Supply Co.,585.99
+P0248,Terra Plus 248,Home,Orion Supply Co.,629.77
+P0249,Nova Essential 249,Garden,Vertex Supply Co.,576.14
+P0250,Nova Plus 250,Electronics,Vertex Supply Co.,291.90
