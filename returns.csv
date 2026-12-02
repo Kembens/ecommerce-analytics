@@ -1,0 +1,1001 @@
+﻿OrderID,CustomerID,ProductID,CustomerName,ReturnReason,RefundAmount
+O0011500,C02368,P0198,Wayne Sykes,Wrong Item,0.00
+O0006476,C01138,P0012,Carole Buckley,Damaged,0.00
+O0013168,C01089,P0044,Benjamin Ingram,Size/Incompatibility,0.00
+O0000863,C02279,P0042,Leopoldo Corominas FalcÃ³,Wrong Item,965.02
+O0005971,C00318,P0228,Kuno Trapp,Changed Mind,0.00
+O0006707,C01099,P0060,Ainoa Abella Planas,Wrong Item,0.00
+O0003018,C01129,P0065,Audrey Marques,Quality Issue,0.00
+O0003782,C00227,P0190,LÃºcia do Pereira,Quality Issue,0.00
+O0003899,C01115,P0206,Kelly Hayden,Size/Incompatibility,0.00
+O0002251,C01704,P0210,Mara Abreu-Matias,Wrong Item,0.00
+O0000543,C00997,P0119,Obdulia Gonzalo CaparrÃ³s,Quality Issue,664.70
+O0004352,C00973,P0234,Georges Collet,Damaged,0.00
+O0012808,C00078,P0121,Yves de la Valentin,Changed Mind,0.00
+O0006632,C00983,P0158,Gianpaolo Bova,Quality Issue,0.00
+O0006706,C00319,P0149,AurÃ©lie Rey-Chartier,Wrong Item,0.00
+O0006979,C01727,P0233,Hortense Bernier,Wrong Item,0.00
+O0007400,C01518,P0132,Dr Trevor Moran,Size/Incompatibility,0.00
+O0011120,C02153,P0016,Dolores Golgi-Anastasi,Quality Issue,0.00
+O0012666,C00059,P0174,Loreto Reina Solano,Wrong Item,0.00
+O0005305,C01740,P0129,Lori Ward,Quality Issue,0.00
+O0002313,C00079,P0078,Johanna de la Fleche,Changed Mind,0.00
+O0007041,C02235,P0024,Urbano Ledesma Requena,Damaged,0.00
+O0001890,C00530,P0128,Nathalie Gomez,Wrong Item,0.00
+O0008992,C00127,P0038,Juliana Mota,Quality Issue,0.00
+O0000170,C00305,P0049,Gabriele Caspar,Changed Mind,1822.51
+O0001796,C01089,P0153,Benjamin Ingram,Changed Mind,0.00
+O0003976,C02305,P0123,Antonella Petrocelli,Size/Incompatibility,0.00
+O0006821,C00361,P0123,Ornella Angiolello,Changed Mind,0.00
+O0007827,C00279,P0027,Esmeralda Alcolea Rojas,Late Delivery,0.00
+O0011810,C02409,P0011,Ã‰rica Jesus,Wrong Item,0.00
+O0001040,C00206,P0188,Dott. Raffaellino Barcella,Size/Incompatibility,0.00
+O0002849,C02417,P0243,Alphons Benussi,Damaged,0.00
+O0003372,C00189,P0067,AgnÃ¨s Aubert de Bouchet,Late Delivery,0.00
+O0008830,C00602,P0139,Alondra Leal AlarcÃ³n,Wrong Item,0.00
+O0010350,C00440,P0220,Yassin Bosch,Size/Incompatibility,0.00
+O0008798,C00790,P0209,Puk Muller,Quality Issue,0.00
+O0000765,C01846,P0047,Luciano Piane-Chiaramonte,Wrong Item,214.70
+O0001594,C01933,P0017,Gelsomina Mazzocchi-Tamburi,Damaged,0.00
+O0014233,C02182,P0129,Jemma Johnson,Size/Incompatibility,0.00
+O0005873,C00273,P0046,Judith Jackson-White,Quality Issue,0.00
+O0009941,C00862,P0090,Nathan Rodriguez,Size/Incompatibility,0.00
+O0005170,C00708,P0029,Melisa Company-SolÃ©,Size/Incompatibility,0.00
+O0010910,C02078,P0010,Margot Kreusel-Cichorius,Wrong Item,0.00
+O0004123,C00460,P0113,Jo Seidel,Quality Issue,0.00
+O0012949,C00037,P0085,Jayda Jochems,Wrong Item,0.00
+O0014483,C00072,P0051,Bruno Teixeira,Wrong Item,0.00
+O0000150,C00521,P0055,Amanda Gonzalez,Wrong Item,1123.17
+O0011737,C02330,P0219,Joseph Pruvost,Size/Incompatibility,0.00
+O0000388,C02335,P0130,Silke Spaan,Wrong Item,370.72
+O0003947,C02459,P0063,Herr Mattias Briemer,Quality Issue,0.00
+O0013403,C00561,P0213,Nova van Ghoerle,Late Delivery,0.00
+O0001374,C00468,P0106,Kyle Holt,Quality Issue,0.00
+O0002885,C00196,P0119,Stan Uittenbosch-Koster,Quality Issue,0.00
+O0014043,C01800,P0021,Luisa Cesaroni,Size/Incompatibility,0.00
+O0011361,C02208,P0096,Lesley Buckley,Size/Incompatibility,0.00
+O0002992,C01304,P0221,Emanuel Rodrigues,Changed Mind,0.00
+O0011596,C01226,P0173,Damian Schuylenborch,Size/Incompatibility,0.00
+O0010582,C00168,P0233,Alix Regnier,Changed Mind,0.00
+O0014868,C01931,P0010,Jonas de Plantard,Quality Issue,0.00
+O0014425,C01834,P0079,Tom Freshour-Oemencs,Changed Mind,0.00
+O0003025,C00613,P0137,Tom Mudden,Size/Incompatibility,0.00
+O0000252,C00302,P0240,Siegried BlÃ¼mel,Quality Issue,327.16
+O0012147,C01330,P0068,Thibault de Laurent,Damaged,0.00
+O0011439,C00060,P0032,Martin Howe,Quality Issue,0.00
+O0007093,C02324,P0046,Jane Owen,Wrong Item,0.00
+O0000933,C00259,P0248,Bethany Hughes,Quality Issue,1656.94
+O0007218,C02201,P0093,Craig Hughes,Wrong Item,0.00
+O0003685,C00431,P0030,Ms Carole Goddard,Changed Mind,0.00
+O0008369,C00818,P0050,Gianni Polizzi,Changed Mind,0.00
+O0009479,C00913,P0170,AmÃ©lie Maillard,Quality Issue,0.00
+O0011725,C02241,P0046,Catharina Lorreijn,Size/Incompatibility,0.00
+O0007418,C00989,P0154,Merijn Wooning-de Grote,Damaged,0.00
+O0010505,C00792,P0167,Aiden Thomas,Late Delivery,0.00
+O0010516,C01717,P0086,Paulina Llanos Artigas,Quality Issue,0.00
+O0013510,C02040,P0061,Obdulia Ortiz Goicoechea,Size/Incompatibility,0.00
+O0007173,C00392,P0030,Caroline Lecoq,Size/Incompatibility,0.00
+O0003329,C00217,P0103,Sarah van Kempen-Jeggij,Quality Issue,0.00
+O0005024,C00920,P0246,Sil Ariens,Wrong Item,0.00
+O0002215,C00155,P0183,Olivier Le Potier,Wrong Item,0.00
+O0002217,C00867,P0057,Alina Kruschwitz B.Sc.,Size/Incompatibility,0.00
+O0014796,C02246,P0028,Leyre de CÃ¡novas,Changed Mind,0.00
+O0002860,C01901,P0156,Lenn van de Noordmark,Wrong Item,0.00
+O0004025,C00375,P0038,Joel Chambers,Size/Incompatibility,0.00
+O0002761,C02415,P0062,Anneli Lange,Damaged,0.00
+O0003291,C00621,P0070,Linda Leonard,Damaged,0.00
+O0010044,C02498,P0122,Lena Symons,Wrong Item,0.00
+O0002627,C01240,P0084,Barry Hall,Quality Issue,0.00
+O0004610,C01959,P0213,Susan-Christelle Techer,Damaged,0.00
+O0013284,C01822,P0154,Antony Smith,Changed Mind,0.00
+O0012473,C01324,P0240,Ivan Pacheco,Quality Issue,0.00
+O0011740,C00951,P0101,Brian LourenÃ§o,Size/Incompatibility,0.00
+O0006662,C00550,P0082,EmÃ­lia Barros,Quality Issue,0.00
+O0013940,C00923,P0016,Hilda Junck,Damaged,0.00
+O0007360,C00176,P0021,Richard King,Changed Mind,0.00
+O0003205,C00127,P0085,Juliana Mota,Damaged,0.00
+O0011753,C00643,P0077,Derek Wright,Late Delivery,0.00
+O0006127,C01818,P0145,Ariadna del Almansa,Late Delivery,0.00
+O0014630,C02182,P0186,Jemma Johnson,Quality Issue,0.00
+O0002679,C02372,P0031,Danielle Lambert,Wrong Item,0.00
+O0003709,C00169,P0092,ClÃ¤re WÃ¤hner B.A.,Quality Issue,0.00
+O0009988,C00149,P0248,Dr Brian Shaw,Size/Incompatibility,0.00
+O0002806,C01083,P0002,Rosa van Oudewater,Wrong Item,0.00
+O0001454,C00840,P0236,Naiara Coelho,Late Delivery,0.00
+O0014422,C00679,P0200,Dr Janet Collins,Quality Issue,0.00
+O0010000,C00450,P0239,Jose Carlos CalderÃ³n Santiago,Size/Incompatibility,0.00
+O0002320,C00283,P0181,Alex Joly,Wrong Item,0.00
+O0013883,C02256,P0211,Reina del Coello,Quality Issue,0.00
+O0012609,C00218,P0037,Maribel Arribas Barroso,Late Delivery,0.00
+O0007334,C01132,P0139,Lana Boddaugh-Peeters,Damaged,0.00
+O0003652,C00602,P0025,Alondra Leal AlarcÃ³n,Wrong Item,0.00
+O0002289,C01249,P0227,Dr Linda Dickinson,Changed Mind,0.00
+O0003624,C00593,P0229,Luc Texier Le Mary,Quality Issue,0.00
+O0013619,C02352,P0247,Gilles Brun,Quality Issue,0.00
+O0004879,C00691,P0091,Lorraine Delannoy,Changed Mind,0.00
+O0001714,C01358,P0172,Zoey Backer-van de Ven,Size/Incompatibility,0.00
+O0014506,C02194,P0187,Patricia Ali,Quality Issue,0.00
+O0003590,C00776,P0008,Jovita ViÃ±a Cornejo,Changed Mind,0.00
+O0009467,C00144,P0011,Prudencio Rojas Alcaraz,Quality Issue,0.00
+O0005156,C00284,P0185,Daniel Juan Solano Prats,Size/Incompatibility,0.00
+O0012595,C02132,P0019,Lisa Davis DDS,Size/Incompatibility,0.00
+O0013674,C01309,P0190,Frau Carina Sorgatz,Quality Issue,0.00
+O0003670,C01528,P0121,Fabio Porta Gomis,Wrong Item,0.00
+O0014325,C02039,P0172,Miriam da Freitas,Quality Issue,0.00
+O0013525,C01285,P0164,Ms Janet Baker,Size/Incompatibility,0.00
+O0008385,C01517,P0057,Laurence-Marianne Gomez,Damaged,0.00
+O0014211,C00226,P0192,Erik Chavez,Quality Issue,0.00
+O0004388,C00244,P0095,Gabriel Melo,Damaged,0.00
+O0009124,C00156,P0054,Augustin Lenoir,Quality Issue,0.00
+O0007895,C00111,P0141,Milan Schweitzer B.A.,Quality Issue,0.00
+O0001490,C02047,P0053,Dirk van Santen,Damaged,0.00
+O0001607,C02354,P0034,Dr. Margita Schinke,Damaged,0.00
+O0008595,C01068,P0107,Fortunata Buonauro,Damaged,0.00
+O0008529,C01383,P0175,Ross Henderson,Late Delivery,0.00
+O0001403,C00239,P0063,Jason Owens,Damaged,0.00
+O0009388,C02499,P0001,Francisco de Lopes,Quality Issue,0.00
+O0003520,C01352,P0179,Reina Quesada-Prat,Wrong Item,0.00
+O0003298,C00029,P0178,Nicholas Byrne,Damaged,0.00
+O0001007,C01597,P0064,Robert Krueger,Wrong Item,0.00
+O0002792,C01921,P0150,Dr Ross Thomas,Quality Issue,0.00
+O0002705,C01177,P0158,Marisa Legnante,Changed Mind,0.00
+O0005614,C02458,P0185,Carla Rudolph,Damaged,0.00
+O0014031,C01527,P0078,FranÃ§oise Buisson-Couturier,Quality Issue,0.00
+O0005684,C00244,P0019,Gabriel Melo,Damaged,0.00
+O0012288,C00695,P0024,Leon Sheppard,Quality Issue,0.00
+O0005401,C00597,P0037,Liv Kuilenburg-Hendricks,Size/Incompatibility,0.00
+O0002358,C00888,P0063,Joost van Salm,Quality Issue,0.00
+O0014681,C00978,P0205,Giacobbe Magrassi,Changed Mind,0.00
+O0000291,C02212,P0011,Dr Harry Marshall,Damaged,177.46
+O0012535,C00610,P0092,Lisa Cafarchia,Quality Issue,0.00
+O0005909,C02415,P0156,Anneli Lange,Changed Mind,0.00
+O0013819,C01156,P0180,Juan Luis Morante Pintor,Size/Incompatibility,0.00
+O0006595,C01385,P0078,Chus Navarro,Size/Incompatibility,0.00
+O0000089,C01406,P0248,Jennifer Krueger,Damaged,4252.64
+O0012999,C01460,P0026,Melissa Bergoglio,Late Delivery,0.00
+O0002233,C00850,P0162,Sarita Checa MuÃ±oz,Damaged,0.00
+O0008274,C02484,P0050,Sancho Muro Morell,Quality Issue,0.00
+O0009323,C01225,P0179,Christine SÃ¤uberlich-Roht,Quality Issue,0.00
+O0007965,C01147,P0098,Jason Heribert van Laon-van de Velden,Changed Mind,0.00
+O0009038,C01915,P0040,Mr Jeffrey Evans,Damaged,0.00
+O0011409,C00242,P0059,Timothy Barton,Damaged,0.00
+O0008392,C02371,P0017,Kevin Batista,Size/Incompatibility,0.00
+O0011750,C01835,P0147,Iker Salazar Gilabert,Changed Mind,0.00
+O0001057,C01818,P0068,Ariadna del Almansa,Size/Incompatibility,0.00
+O0000904,C00167,P0204,Damian Hoogers,Damaged,134.03
+O0014221,C00631,P0180,William Launay,Size/Incompatibility,0.00
+O0013627,C02300,P0001,Camila de Martins,Damaged,0.00
+O0002040,C01692,P0112,Arnaude Bernard de Dijoux,Late Delivery,0.00
+O0001612,C01756,P0012,Francisca Sanjuan Garmendia,Size/Incompatibility,0.00
+O0014520,C02377,P0021,Nicole Andrade,Quality Issue,0.00
+O0000737,C02468,P0135,Juan Asensio Anaya,Changed Mind,1074.71
+O0005964,C00069,P0175,Brian Adams,Changed Mind,0.00
+O0011876,C01558,P0105,Mr Darren Scott,Damaged,0.00
+O0007309,C00445,P0101,Seth Kalman,Late Delivery,0.00
+O0009053,C00305,P0054,Gabriele Caspar,Wrong Item,0.00
+O0006178,C02482,P0070,Livia Rotteveel,Wrong Item,0.00
+O0013556,C01737,P0186,Nath Le Roux,Damaged,0.00
+O0002865,C00406,P0127,Macaria del Solana,Damaged,0.00
+O0010057,C00417,P0012,Monique Raynaud du Fournier,Wrong Item,0.00
+O0001419,C01153,P0250,Luna AssunÃ§Ã£o,Damaged,0.00
+O0005915,C01944,P0132,Candela BayÃ³n CÃ¡rdenas,Quality Issue,0.00
+O0004149,C02104,P0093,Alonso Toledo CarreÃ±o,Late Delivery,0.00
+O0013110,C01428,P0092,Albin Schacht-Seip,Damaged,0.00
+O0013686,C00786,P0111,SalomÃ© Garriga Gibert,Wrong Item,0.00
+O0001011,C02053,P0098,LetÃ­cia do Alves,Size/Incompatibility,0.00
+O0008635,C01712,P0022,David Maxwell,Late Delivery,0.00
+O0007589,C01795,P0188,Floortje Cornelissen,Damaged,0.00
+O0004190,C01816,P0141,Jamie Duivenvoorden,Wrong Item,0.00
+O0014954,C01226,P0208,Damian Schuylenborch,Quality Issue,0.00
+O0010529,C01066,P0209,Vincent Chandler,Changed Mind,0.00
+O0009825,C00642,P0103,Senna Linschoten-Latier,Wrong Item,0.00
+O0005146,C01992,P0146,Caetana Brito,Quality Issue,0.00
+O0008938,C01097,P0052,Adriana Barozzi,Damaged,0.00
+O0009616,C01973,P0020,Vinko Roht-Jessel,Wrong Item,0.00
+O0008701,C02062,P0240,Miguel Ãngel Barriga Vigil,Size/Incompatibility,0.00
+O0003801,C01015,P0225,Heather Scott,Damaged,0.00
+O0010382,C00932,P0248,Baudelio Torrents Tena,Wrong Item,0.00
+O0003746,C00240,P0031,Ã‰lodie Regnier Le RiviÃ¨re,Damaged,0.00
+O0009074,C02228,P0167,Wout Bosman,Wrong Item,0.00
+O0011362,C02473,P0007,Kim Knight,Size/Incompatibility,0.00
+O0008049,C01761,P0037,Laurens Janse,Quality Issue,0.00
+O0001386,C00814,P0212,Juliette Jean,Wrong Item,0.00
+O0010183,C01216,P0173,Rita Trapp,Changed Mind,0.00
+O0004873,C02235,P0227,Urbano Ledesma Requena,Damaged,0.00
+O0000736,C00281,P0025,NoÃ«l De Oliveira,Quality Issue,545.69
+O0005713,C01209,P0178,Noa AssunÃ§Ã£o,Quality Issue,0.00
+O0005423,C01238,P0195,Cory Cox,Damaged,0.00
+O0004013,C01455,P0122,Maria Brito,Late Delivery,0.00
+O0002859,C00453,P0237,Larissa Lima-Lopes,Wrong Item,0.00
+O0009897,C01153,P0104,Luna AssunÃ§Ã£o,Size/Incompatibility,0.00
+O0004537,C00713,P0106,Edu TomÃ© Arteaga,Size/Incompatibility,0.00
+O0004581,C01167,P0091,Dennis Bruder-Wesack,Changed Mind,0.00
+O0007656,C02234,P0216,Sig.ra Renata Pertile,Wrong Item,0.00
+O0005999,C02025,P0123,Isaac Millet,Late Delivery,0.00
+O0000885,C01940,P0085,Doris Wesack,Size/Incompatibility,1571.53
+O0009027,C01705,P0043,Gerhard DÃ¶rr,Quality Issue,0.00
+O0003234,C01933,P0109,Gelsomina Mazzocchi-Tamburi,Wrong Item,0.00
+O0005602,C00785,P0184,Marijn van Nederlotharingen,Damaged,0.00
+O0002418,C00783,P0009,Debra Bull,Quality Issue,0.00
+O0005359,C00516,P0136,Tammy Hernandez,Changed Mind,0.00
+O0011010,C00745,P0183,Tatiana Verga-Renier,Quality Issue,0.00
+O0004949,C01902,P0025,Ashley Simmons,Late Delivery,0.00
+O0005934,C00313,P0098,Thibaut Michaud,Wrong Item,0.00
+O0002920,C00959,P0219,Valentim Figueiredo,Quality Issue,0.00
+O0010839,C00326,P0133,Clelia Botticelli,Damaged,0.00
+O0005599,C00763,P0140,Mare Roose,Changed Mind,0.00
+O0003699,C00651,P0232,Michelle Wheeler,Size/Incompatibility,0.00
+O0012168,C01265,P0102,Marcelle MendÃ¨s,Quality Issue,0.00
+O0009956,C01982,P0055,Giulia Forza-Perini,Quality Issue,0.00
+O0014085,C00299,P0024,Nicole Valenzuela,Damaged,0.00
+O0006881,C01130,P0084,Geronimo Tosi-Jacuzzi,Quality Issue,0.00
+O0009159,C00182,P0090,Brandon Griffin,Quality Issue,0.00
+O0010217,C00381,P0222,Inmaculada Alcalde Borja,Wrong Item,0.00
+O0004402,C01729,P0039,Paul Taylor,Size/Incompatibility,0.00
+O0010805,C02253,P0167,Salvador Amorim,Quality Issue,0.00
+O0005932,C00394,P0094,Filipe Costa,Wrong Item,0.00
+O0001523,C01200,P0178,Mr Toby Smith,Changed Mind,0.00
+O0011307,C01057,P0073,Caroline Murphy,Wrong Item,0.00
+O0002563,C00908,P0232,Jackie Wallace,Damaged,0.00
+O0002129,C02249,P0240,JosÃ© Fonseca,Quality Issue,0.00
+O0001087,C00259,P0089,Bethany Hughes,Wrong Item,0.00
+O0001963,C01952,P0018,Hatice WeiÃŸ B.Eng.,Damaged,0.00
+O0005621,C01511,P0146,Ninthe Jacquot,Size/Incompatibility,0.00
+O0014991,C02275,P0065,Dr. Dawn Campbell,Changed Mind,0.00
+O0012838,C02120,P0082,Lara de Boer,Quality Issue,0.00
+O0003066,C00143,P0140,Denis Marion,Wrong Item,0.00
+O0012723,C01930,P0071,Danilo Smirnoff,Late Delivery,0.00
+O0013287,C00059,P0150,Loreto Reina Solano,Size/Incompatibility,0.00
+O0003616,C01927,P0037,Dietlinde Schacht,Damaged,0.00
+O0011374,C01384,P0113,Kendra Black,Late Delivery,0.00
+O0012364,C00029,P0027,Nicholas Byrne,Quality Issue,0.00
+O0008291,C01260,P0066,Jacob French,Quality Issue,0.00
+O0009069,C00685,P0050,Isaiah Padilla,Changed Mind,0.00
+O0001347,C00425,P0239,Martino Pizzo,Quality Issue,0.00
+O0008770,C01161,P0203,Vincentio Gualandi,Changed Mind,0.00
+O0011194,C01983,P0045,Hector Laguna Plaza,Late Delivery,0.00
+O0003571,C00571,P0247,Roland Salmon,Changed Mind,0.00
+O0001122,C01839,P0047,Elisa de Benavides,Quality Issue,0.00
+O0001534,C01997,P0159,Sig.ra Luigina Satta,Changed Mind,0.00
+O0002944,C00089,P0224,ConstanÃ§a Pires-Andrade,Quality Issue,0.00
+O0011829,C02169,P0124,SebastiÃ£o Abreu,Changed Mind,0.00
+O0009361,C01309,P0172,Frau Carina Sorgatz,Changed Mind,0.00
+O0007013,C01808,P0078,Lorraine Brookes,Quality Issue,0.00
+O0006889,C02186,P0052,Sean Pearce-Austin,Wrong Item,0.00
+O0011337,C02303,P0107,Dott. Giacinto Travaglio,Wrong Item,0.00
+O0012465,C00182,P0063,Brandon Griffin,Quality Issue,0.00
+O0014943,C01626,P0056,Sybille Gute B.Sc.,Wrong Item,0.00
+O0004246,C00778,P0042,Amanda Brugnaro,Size/Incompatibility,0.00
+O0001633,C01143,P0074,Francis Wright,Wrong Item,0.00
+O0004063,C00990,P0186,Paul Georges-Joseph,Quality Issue,0.00
+O0009376,C02163,P0237,Marta Morais,Late Delivery,0.00
+O0013010,C01407,P0121,Francisco Antunes-Barbosa,Quality Issue,0.00
+O0011888,C00011,P0021,Robert Ochoa,Quality Issue,0.00
+O0012460,C01681,P0052,Luciana Gregorio,Damaged,0.00
+O0005768,C00151,P0226,Margaud Buisson,Size/Incompatibility,0.00
+O0003015,C00165,P0028,Ã‰milie Salmon,Damaged,0.00
+O0010472,C02497,P0086,Joyce Bentley,Size/Incompatibility,0.00
+O0003729,C00705,P0062,Cameron Turner,Damaged,0.00
+O0013318,C00593,P0096,Luc Texier Le Mary,Damaged,0.00
+O0003853,C02314,P0089,Vittoria Stefanelli,Late Delivery,0.00
+O0006162,C01228,P0156,Tycho van Hamaland,Late Delivery,0.00
+O0000100,C02304,P0054,Rui Miranda,Quality Issue,311.28
+O0012062,C01554,P0175,Ã‰rica Leal,Changed Mind,0.00
+O0008123,C02047,P0024,Dirk van Santen,Wrong Item,0.00
+O0014316,C02037,P0182,Giuliana Zaccardo,Changed Mind,0.00
+O0011821,C02290,P0210,Garry Bradley,Late Delivery,0.00
+O0008374,C01964,P0088,Jade Hazenveld,Size/Incompatibility,0.00
+O0001036,C01806,P0020,Bibiana Sanmiguel Rosa,Damaged,0.00
+O0014618,C02402,P0170,Hannah van de Wiel,Changed Mind,0.00
+O0001745,C00858,P0136,Paulino de Valverde,Quality Issue,0.00
+O0004897,C00481,P0201,Max Backer,Damaged,0.00
+O0010476,C00631,P0230,William Launay,Quality Issue,0.00
+O0004011,C02058,P0152,Dipl.-Ing. Ignaz Hartung B.A.,Wrong Item,0.00
+O0003920,C00626,P0229,Candelario Gabriel Morera Marcos,Wrong Item,0.00
+O0001587,C00418,P0140,Rosalia Paganini-Tebaldi,Wrong Item,0.00
+O0008901,C01241,P0247,AnÃ­bal Sarabia Jove,Wrong Item,0.00
+O0004666,C00218,P0040,Maribel Arribas Barroso,Changed Mind,0.00
+O0009605,C01597,P0100,Robert Krueger,Size/Incompatibility,0.00
+O0006551,C00495,P0022,Christopher Pope,Damaged,0.00
+O0000287,C01054,P0162,Aimee Evans-Duncan,Damaged,424.48
+O0013776,C00580,P0071,Rowan Oda,Size/Incompatibility,0.00
+O0013464,C01491,P0187,Jason Bell,Quality Issue,0.00
+O0014750,C01029,P0054,Else Hamann,Changed Mind,0.00
+O0010950,C00221,P0086,Henri Dehmel B.Sc.,Quality Issue,0.00
+O0013325,C00465,P0017,Rodrigo Morais,Wrong Item,0.00
+O0014439,C00584,P0126,Lucy Lamy,Quality Issue,0.00
+O0001624,C00727,P0128,VenceslÃ¡s Vargas,Wrong Item,0.00
+O0013414,C00465,P0226,Rodrigo Morais,Changed Mind,0.00
+O0000352,C01603,P0234,Brian Harrell,Size/Incompatibility,322.08
+O0014354,C02015,P0047,Jasper de Man,Damaged,0.00
+O0003617,C01049,P0162,NicolÃ² Scalfaro-Cantimori,Damaged,0.00
+O0000567,C01680,P0220,Rita Powell-Short,Quality Issue,452.95
+O0000915,C00963,P0231,Javiera CerdÃ¡ Herrera,Quality Issue,606.08
+O0004550,C01340,P0177,Angela Killer,Wrong Item,0.00
+O0005782,C01733,P0078,Catarina Castro-Pinto,Size/Incompatibility,0.00
+O0002958,C00868,P0073,Ã‰douard-Paul Rodrigues,Late Delivery,0.00
+O0009225,C00788,P0227,Caterina Colletti,Late Delivery,0.00
+O0007835,C01010,P0231,ThÃ©rÃ¨se-Ã‰lise Bruneau,Quality Issue,0.00
+O0011002,C00241,P0170,Caitlin Walker,Size/Incompatibility,0.00
+O0013959,C01459,P0202,Stefani Brenna,Changed Mind,0.00
+O0007744,C00406,P0135,Macaria del Solana,Size/Incompatibility,0.00
+O0001580,C01693,P0247,Sig.ra Liana Bonatti,Quality Issue,0.00
+O0013888,C00570,P0176,Mia Maia,Changed Mind,0.00
+O0001399,C00702,P0249,Dan Schuster,Quality Issue,0.00
+O0001531,C00676,P0034,Constance Arnaud Le Verdier,Damaged,0.00
+O0013881,C00633,P0086,Ekkehart Mosemann B.A.,Late Delivery,0.00
+O0007794,C01181,P0036,Dott. Gianfranco Gadda,Size/Incompatibility,0.00
+O0005351,C01778,P0032,Gabriel del MontalbÃ¡n,Wrong Item,0.00
+O0001625,C01002,P0085,Nicole Ollivier,Size/Incompatibility,0.00
+O0002526,C01990,P0181,Ivo Teixeira,Quality Issue,0.00
+O0002228,C01448,P0175,Jules Kremer-Roodesteijn,Damaged,0.00
+O0000488,C02191,P0164,Sig.ra Marta Bernardini,Quality Issue,1111.51
+O0003290,C01143,P0104,Francis Wright,Changed Mind,0.00
+O0012693,C02343,P0045,Xavier Correia,Damaged,0.00
+O0000380,C00878,P0176,Susan Thomas,Quality Issue,476.67
+O0011276,C01410,P0151,Ing. Angelica Margraf B.Sc.,Changed Mind,0.00
+O0002969,C00633,P0042,Ekkehart Mosemann B.A.,Late Delivery,0.00
+O0005041,C00447,P0020,Brunilda Figuerola VelÃ¡zquez,Wrong Item,0.00
+O0014594,C00945,P0043,Mr Mohamed Thomas,Size/Incompatibility,0.00
+O0007306,C01066,P0247,Vincent Chandler,Damaged,0.00
+O0000358,C00489,P0115,Annetta Gianinazzi,Changed Mind,842.04
+O0010158,C01443,P0201,NoÃ«l-Alain Regnier,Changed Mind,0.00
+O0008300,C00205,P0175,Emin Jacobi JÃ¤ckel,Quality Issue,0.00
+O0010876,C02374,P0148,Miss Aimee Butler,Changed Mind,0.00
+O0000048,C00351,P0027,Mark Kent,Wrong Item,212.02
+O0006313,C01293,P0233,Sig. Federigo Moccia,Changed Mind,0.00
+O0011657,C01609,P0078,Puccio Ferrante-Beffa,Quality Issue,0.00
+O0013568,C01847,P0222,Graham Graham,Wrong Item,0.00
+O0000709,C01305,P0103,Rens Wagenvoort,Damaged,1051.41
+O0006299,C00845,P0133,Petra Cardoso,Quality Issue,0.00
+O0003955,C00042,P0008,Ema-Andreia Amaral,Damaged,0.00
+O0000837,C00542,P0201,Erika Marino,Late Delivery,1181.38
+O0011545,C02258,P0142,Luce Didier Le Rossi,Damaged,0.00
+O0002343,C01543,P0247,Claas Wulff B.Sc.,Changed Mind,0.00
+O0005730,C01842,P0211,Sophia Comisso,Size/Incompatibility,0.00
+O0012131,C01442,P0121,Douglas Montoya,Changed Mind,0.00
+O0012437,C00791,P0121,JosÃ©phine Thomas,Late Delivery,0.00
+O0007542,C00948,P0234,Bruno Corbacho Domingo,Changed Mind,0.00
+O0007404,C00638,P0027,Mrs. Christine Wise MD,Quality Issue,0.00
+O0006339,C00804,P0022,Sancho Hierro-Torralba,Quality Issue,0.00
+O0004961,C00403,P0029,Lisandro Carvalho,Damaged,0.00
+O0012361,C00535,P0106,George Mills,Changed Mind,0.00
+O0013620,C00554,P0232,JÃºlia SimÃµes,Wrong Item,0.00
+O0014571,C01014,P0221,Ingrid Davids,Damaged,0.00
+O0010369,C01680,P0036,Rita Powell-Short,Changed Mind,0.00
+O0012588,C01238,P0193,Cory Cox,Size/Incompatibility,0.00
+O0004392,C00433,P0085,Mark Margraf-Martin,Wrong Item,0.00
+O0008133,C00406,P0017,Macaria del Solana,Changed Mind,0.00
+O0013437,C00868,P0108,Ã‰douard-Paul Rodrigues,Quality Issue,0.00
+O0004901,C01029,P0011,Else Hamann,Damaged,0.00
+O0008608,C01761,P0087,Laurens Janse,Damaged,0.00
+O0006082,C01361,P0052,Giulietta Morgagni,Damaged,0.00
+O0007014,C02306,P0041,Deborah Lawrence-Watson,Damaged,0.00
+O0004059,C00446,P0207,Laure Baudry,Late Delivery,0.00
+O0006770,C02391,P0052,Cristian Vendrell-Moll,Changed Mind,0.00
+O0004922,C00972,P0124,Dr Nicholas Freeman,Quality Issue,0.00
+O0010991,C02146,P0144,LeÃ³n Prada Torres,Changed Mind,0.00
+O0011493,C01022,P0217,Peggy Graves,Changed Mind,0.00
+O0008684,C00517,P0187,InÃªs GonÃ§alves,Size/Incompatibility,0.00
+O0004316,C00011,P0233,Robert Ochoa,Wrong Item,0.00
+O0004744,C00213,P0170,Martina Galuppi,Size/Incompatibility,0.00
+O0013930,C01213,P0090,Lorraine Maury,Late Delivery,0.00
+O0003839,C00332,P0158,Ryan Jensen,Size/Incompatibility,0.00
+O0001255,C02007,P0219,Michele Gradenigo-Montalcini,Size/Incompatibility,0.00
+O0004756,C00841,P0109,Adele Ferrante,Damaged,0.00
+O0001476,C01702,P0078,Sibilla Zorbach-Henck,Changed Mind,0.00
+O0014383,C01944,P0090,Candela BayÃ³n CÃ¡rdenas,Size/Incompatibility,0.00
+O0012315,C01595,P0022,Rodrigo LourenÃ§o,Size/Incompatibility,0.00
+O0013925,C02451,P0199,Katy Walker,Changed Mind,0.00
+O0004867,C01142,P0234,David Williams,Changed Mind,0.00
+O0011157,C02375,P0032,MarÃ­a Arce Cano,Size/Incompatibility,0.00
+O0014343,C01125,P0057,Joanna Cox,Late Delivery,0.00
+O0011095,C01940,P0118,Doris Wesack,Damaged,0.00
+O0003939,C01365,P0085,CÃ©cile BÃ¨gue,Late Delivery,0.00
+O0010664,C00162,P0221,Christopher Branch,Size/Incompatibility,0.00
+O0000305,C01383,P0069,Ross Henderson,Wrong Item,314.76
+O0002324,C01850,P0234,Liv Room,Wrong Item,0.00
+O0008994,C01244,P0072,Barbara Rodriguez,Quality Issue,0.00
+O0010916,C01609,P0144,Puccio Ferrante-Beffa,Quality Issue,0.00
+O0014413,C02149,P0147,Alice GonÃ§alves,Size/Incompatibility,0.00
+O0006487,C01710,P0086,Alondra Leon,Wrong Item,0.00
+O0014473,C02048,P0139,Emir Brizee,Wrong Item,0.00
+O0013218,C01189,P0241,Paride Abate,Damaged,0.00
+O0011793,C01317,P0179,Luisa Lehmann-Hendriks,Quality Issue,0.00
+O0006260,C02304,P0246,Rui Miranda,Changed Mind,0.00
+O0001740,C02415,P0214,Anneli Lange,Changed Mind,0.00
+O0013157,C01048,P0238,Beppe Zamengo,Wrong Item,0.00
+O0012670,C01863,P0017,Joaquim Rocha,Wrong Item,0.00
+O0006581,C00841,P0075,Adele Ferrante,Wrong Item,0.00
+O0013994,C02387,P0045,Dipl.-Ing. Marco Tlustek B.A.,Wrong Item,0.00
+O0003275,C00446,P0132,Laure Baudry,Size/Incompatibility,0.00
+O0010846,C00329,P0163,Erdal Eberhardt MBA.,Damaged,0.00
+O0002168,C00851,P0215,Lucy Toussaint,Quality Issue,0.00
+O0001394,C00357,P0179,Tracey Bradshaw-Richards,Wrong Item,0.00
+O0005525,C01283,P0141,Frau Melissa Johann B.A.,Wrong Item,0.00
+O0002544,C02088,P0182,HonorÃ© Bailly,Size/Incompatibility,0.00
+O0012802,C00922,P0162,Eva Barbosa,Quality Issue,0.00
+O0007521,C01110,P0054,Margaret Begum,Size/Incompatibility,0.00
+O0006007,C02286,P0022,Jordana Carrera,Late Delivery,0.00
+O0001271,C02392,P0026,Mr Arthur Butcher,Changed Mind,0.00
+O0002141,C01004,P0101,Brandi Meyers,Wrong Item,0.00
+O0013550,C01698,P0004,Cristiano Costa-Macedo,Quality Issue,0.00
+O0006804,C00465,P0004,Rodrigo Morais,Quality Issue,0.00
+O0013562,C00121,P0023,Gerard Lindner,Damaged,0.00
+O0006265,C01163,P0022,Alfred Davis,Late Delivery,0.00
+O0014712,C00659,P0017,Tammy Barnett,Size/Incompatibility,0.00
+O0006787,C00669,P0029,Elizabeth Verharen,Damaged,0.00
+O0009943,C00589,P0092,JosÃ© MarÃ­a Garriga Corominas,Size/Incompatibility,0.00
+O0006905,C00195,P0249,Odalis Conde Palacio,Size/Incompatibility,0.00
+O0011710,C01958,P0076,Emily Bowen,Wrong Item,0.00
+O0011275,C02273,P0131,Marine Joubert,Damaged,0.00
+O0008935,C00804,P0165,Sancho Hierro-Torralba,Late Delivery,0.00
+O0014785,C00211,P0142,Mark Alexander,Wrong Item,0.00
+O0008599,C00464,P0038,Giuseppina Rizzoli-Duodo,Damaged,0.00
+O0014469,C01505,P0155,Mario Disdero-Gabrieli,Damaged,0.00
+O0007945,C02201,P0233,Craig Hughes,Changed Mind,0.00
+O0002391,C00428,P0013,Kaylee Latier-de Graaf,Wrong Item,0.00
+O0009484,C00850,P0145,Sarita Checa MuÃ±oz,Damaged,0.00
+O0007064,C01447,P0038,Michele Agostinelli,Late Delivery,0.00
+O0009560,C00499,P0017,Emily Kuijpers-Marchal,Damaged,0.00
+O0013919,C00817,P0209,Constance de la Jourdan,Changed Mind,0.00
+O0009932,C00532,P0080,AmÃ©rico Duque Francisco,Changed Mind,0.00
+O0007043,C01520,P0153,Ing. Roswita HeÃŸ,Damaged,0.00
+O0012521,C02031,P0180,Victor Joubert,Size/Incompatibility,0.00
+O0012405,C01516,P0029,Samanta Manrique Ãlamo,Quality Issue,0.00
+O0008216,C01233,P0146,Billy Nash,Wrong Item,0.00
+O0006052,C01511,P0065,Ninthe Jacquot,Wrong Item,0.00
+O0006978,C01591,P0225,Dr Jonathan Bowen,Late Delivery,0.00
+O0013302,C00325,P0179,Hugo Antunes,Changed Mind,0.00
+O0006271,C02356,P0068,Piero Ortese,Size/Incompatibility,0.00
+O0007454,C01377,P0079,Charo Heredia Lobo,Wrong Item,0.00
+O0007272,C01846,P0159,Luciano Piane-Chiaramonte,Changed Mind,0.00
+O0012369,C00327,P0121,Simone Barre de la Arnaud,Quality Issue,0.00
+O0004124,C01750,P0112,Sara Ribeiro,Quality Issue,0.00
+O0001140,C00783,P0131,Debra Bull,Quality Issue,0.00
+O0005293,C00911,P0052,Bernadette Barbier,Size/Incompatibility,0.00
+O0007748,C00119,P0149,Dr. Susana Trommler,Size/Incompatibility,0.00
+O0012715,C01661,P0024,Carrie Evans,Changed Mind,0.00
+O0010264,C02130,P0122,Emir van Mook,Changed Mind,0.00
+O0011274,C01472,P0067,Ermanno Naccari,Damaged,0.00
+O0005529,C02249,P0085,JosÃ© Fonseca,Damaged,0.00
+O0000829,C01227,P0153,Jari van der Noot,Damaged,350.13
+O0014683,C00143,P0133,Denis Marion,Wrong Item,0.00
+O0003754,C01553,P0104,Mara-PatrÃ­cia Azevedo,Size/Incompatibility,0.00
+O0007641,C00960,P0088,AimÃ© Maillot-Thomas,Quality Issue,0.00
+O0012037,C01878,P0202,Sophie Schroeff,Quality Issue,0.00
+O0012215,C01252,P0073,Kayla Miles,Size/Incompatibility,0.00
+O0001262,C01191,P0249,Fernando Figueras,Damaged,0.00
+O0004442,C02169,P0044,SebastiÃ£o Abreu,Wrong Item,0.00
+O0008582,C02107,P0154,Prof. Sven Mielcarek B.Eng.,Size/Incompatibility,0.00
+O0007248,C00302,P0130,Siegried BlÃ¼mel,Quality Issue,0.00
+O0011624,C02479,P0007,Joana Domingues,Quality Issue,0.00
+O0009821,C01555,P0213,Guus Dirksen,Changed Mind,0.00
+O0011514,C00396,P0046,Bryan Bouwhuisen-van Mare,Quality Issue,0.00
+O0014428,C02251,P0106,Isaac Ferreira,Late Delivery,0.00
+O0002590,C00817,P0083,Constance de la Jourdan,Wrong Item,0.00
+O0014005,C00974,P0026,Renata Schleich-Siering,Changed Mind,0.00
+O0007325,C00686,P0154,Baccio Navarria-Jacuzzi,Changed Mind,0.00
+O0009404,C00577,P0216,Dott. Luisa Spinelli,Changed Mind,0.00
+O0011844,C00556,P0070,Ettore Borsiere,Changed Mind,0.00
+O0005407,C01250,P0219,Sophia Comencini,Damaged,0.00
+O0002803,C01513,P0069,Klaus Eberhardt B.Eng.,Changed Mind,0.00
+O0006424,C02343,P0136,Xavier Correia,Damaged,0.00
+O0005795,C01444,P0163,Victoria Thompson,Wrong Item,0.00
+O0002685,C01128,P0218,Caroline Kirk,Quality Issue,0.00
+O0009903,C02237,P0179,Kimberley Palmer-Bowen,Damaged,0.00
+O0008818,C01846,P0048,Luciano Piane-Chiaramonte,Changed Mind,0.00
+O0003308,C01067,P0139,Monique-CÃ©cile Gallet,Size/Incompatibility,0.00
+O0013899,C00095,P0115,Patricia Jackson,Quality Issue,0.00
+O0004863,C00732,P0065,Marino Jove Rocamora,Size/Incompatibility,0.00
+O0009738,C02280,P0228,Jane Evans,Size/Incompatibility,0.00
+O0000477,C01823,P0044,Leonor da Branco,Quality Issue,580.96
+O0011397,C02263,P0170,Bryan Jesus,Wrong Item,0.00
+O0004562,C02087,P0080,Dipl.-Ing. Fridolin KÃ¼hnert MBA.,Wrong Item,0.00
+O0008197,C01304,P0238,Emanuel Rodrigues,Wrong Item,0.00
+O0002010,C01794,P0223,CÃ©sar Vaz,Changed Mind,0.00
+O0004116,C00774,P0081,Ã‰tienne Gaudin,Size/Incompatibility,0.00
+O0009595,C00184,P0020,Sean Mason,Wrong Item,0.00
+O0008789,C02471,P0038,Jann Drubin B.A.,Wrong Item,0.00
+O0004707,C01893,P0056,Univ.Prof. Genoveva AustermÃ¼hle,Wrong Item,0.00
+O0000340,C01667,P0229,Leslie Hardy-Wilkinson,Late Delivery,297.90
+O0003805,C00662,P0167,Melisa Cardona Rios,Changed Mind,0.00
+O0007515,C02272,P0028,Julian Baker,Size/Incompatibility,0.00
+O0001684,C01061,P0164,Biagio Garrone,Wrong Item,0.00
+O0004985,C01982,P0022,Giulia Forza-Perini,Quality Issue,0.00
+O0000795,C00319,P0108,AurÃ©lie Rey-Chartier,Quality Issue,487.88
+O0010042,C00435,P0222,Teresa Ramos-Pinto,Quality Issue,0.00
+O0014443,C00062,P0234,Alexandre Ã‰tienne,Damaged,0.00
+O0010310,C01050,P0217,Mr Geoffrey Clarke,Wrong Item,0.00
+O0001035,C00986,P0016,LuÃ­sa AraÃºjo,Damaged,0.00
+O0001455,C00189,P0141,AgnÃ¨s Aubert de Bouchet,Late Delivery,0.00
+O0011147,C01837,P0039,Henry Williams,Quality Issue,0.00
+O0001535,C01845,P0113,Gemma Kaur,Late Delivery,0.00
+O0008930,C02374,P0198,Miss Aimee Butler,Size/Incompatibility,0.00
+O0009354,C02324,P0014,Jane Owen,Late Delivery,0.00
+O0007485,C01441,P0135,Guy Martineau,Wrong Item,0.00
+O0010328,C00530,P0122,Nathalie Gomez,Size/Incompatibility,0.00
+O0005050,C00379,P0123,Andreia AraÃºjo,Quality Issue,0.00
+O0003099,C00922,P0109,Eva Barbosa,Damaged,0.00
+O0000169,C00722,P0243,Loreto OrtuÃ±o PeirÃ³,Quality Issue,388.87
+O0009842,C01545,P0081,Salvador Barros,Quality Issue,0.00
+O0001494,C00085,P0010,Victoire Chauvin,Size/Incompatibility,0.00
+O0007059,C00212,P0079,Hans-Christian Zimmer,Damaged,0.00
+O0009090,C01439,P0021,Aaron Oconnor,Quality Issue,0.00
+O0002967,C01562,P0182,Dott. Chiara Ciampi,Damaged,0.00
+O0000435,C00273,P0140,Judith Jackson-White,Changed Mind,1317.66
+O0013845,C00662,P0165,Melisa Cardona Rios,Changed Mind,0.00
+O0013998,C01271,P0144,Lope Sosa Soler,Late Delivery,0.00
+O0010841,C02231,P0079,Tobias Wesack-Wirth,Changed Mind,0.00
+O0004314,C01889,P0045,Dr Naomi Davies,Damaged,0.00
+O0011815,C02343,P0092,Xavier Correia,Quality Issue,0.00
+O0013442,C00094,P0048,Vincent Hamilton,Late Delivery,0.00
+O0004078,C01313,P0115,Michael Flores,Late Delivery,0.00
+O0014563,C01845,P0222,Gemma Kaur,Changed Mind,0.00
+O0013394,C02172,P0038,Mathew Case,Quality Issue,0.00
+O0003781,C02124,P0216,Victoria Frost,Late Delivery,0.00
+O0005387,C02306,P0225,Deborah Lawrence-Watson,Late Delivery,0.00
+O0007535,C02439,P0020,Rodrigo Tavares,Quality Issue,0.00
+O0000926,C02407,P0118,Dr. Oda Seip,Quality Issue,626.58
+O0009103,C02015,P0025,Jasper de Man,Quality Issue,0.00
+O0007337,C02487,P0215,Elin Heymans,Wrong Item,0.00
+O0013573,C00775,P0196,Frau Annamaria Scheuermann,Late Delivery,0.00
+O0011098,C01703,P0136,Eduardo Cruz,Quality Issue,0.00
+O0009101,C00824,P0139,Helmtrud Gumprich,Late Delivery,0.00
+O0001108,C01163,P0226,Alfred Davis,Changed Mind,0.00
+O0001054,C02145,P0079,Hollie Newman,Wrong Item,0.00
+O0008607,C01248,P0129,Roger Foster,Late Delivery,0.00
+O0004216,C00364,P0049,Virginie Collin Le Bouchet,Changed Mind,0.00
+O0013830,C01269,P0207,Kevin Lopes,Quality Issue,0.00
+O0010897,C01424,P0137,Cristiano Paiva,Size/Incompatibility,0.00
+O0001023,C01297,P0016,Dott. Coluccio Pistoletto,Size/Incompatibility,0.00
+O0014702,C00504,P0219,Lucas Matias,Changed Mind,0.00
+O0010674,C01941,P0007,Antoine Julien-Lemonnier,Quality Issue,0.00
+O0006670,C00212,P0036,Hans-Christian Zimmer,Changed Mind,0.00
+O0005026,C00871,P0165,Dr. Irena Carsten B.A.,Changed Mind,0.00
+O0008604,C02278,P0194,Maaike van der Noot,Quality Issue,0.00
+O0006078,C00238,P0060,Giulietta Redi,Wrong Item,0.00
+O0002513,C00251,P0053,Janette SchÃ¼ler,Changed Mind,0.00
+O0004245,C01588,P0187,Hernando Feliu Llamas,Size/Incompatibility,0.00
+O0006422,C00821,P0012,Lindsey Galijn-Strik,Size/Incompatibility,0.00
+O0002202,C02287,P0095,Eleni Pergande B.Sc.,Quality Issue,0.00
+O0007822,C02338,P0029,Mrs Anne Green,Late Delivery,0.00
+O0014007,C02472,P0104,Dott. Rosalia Parmitano,Late Delivery,0.00
+O0007979,C00562,P0008,Urs SpieÃŸ B.Eng.,Changed Mind,0.00
+O0004514,C01361,P0210,Giulietta Morgagni,Wrong Item,0.00
+O0004673,C00292,P0167,Kathleen Fields,Damaged,0.00
+O0012528,C01905,P0023,Vincenzo Vergerio-Lerner,Size/Incompatibility,0.00
+O0009751,C01234,P0057,Daphne van der Ven,Size/Incompatibility,0.00
+O0000469,C01758,P0051,Emelina Cisneros Cadenas,Damaged,505.36
+O0003370,C02151,P0141,Richard Klein de la Bernard,Size/Incompatibility,0.00
+O0013153,C00909,P0150,Nova van 't Wel-Weijters,Late Delivery,0.00
+O0011104,C01664,P0025,Ibrahim Timmerman-Brizee,Quality Issue,0.00
+O0013779,C02168,P0241,Sophie Jones,Damaged,0.00
+O0013409,C02207,P0024,Liliana Armani-Ceci,Wrong Item,0.00
+O0004979,C01738,P0058,Rosa Gabrieli,Size/Incompatibility,0.00
+O0013138,C01664,P0154,Ibrahim Timmerman-Brizee,Size/Incompatibility,0.00
+O0006283,C00213,P0089,Martina Galuppi,Quality Issue,0.00
+O0006598,C01019,P0030,Jenaro Morera-Tomas,Damaged,0.00
+O0003480,C01407,P0168,Francisco Antunes-Barbosa,Size/Incompatibility,0.00
+O0012880,C00470,P0009,Livio Modiano,Quality Issue,0.00
+O0005793,C00212,P0117,Hans-Christian Zimmer,Wrong Item,0.00
+O0014075,C00455,P0044,Bradley White,Size/Incompatibility,0.00
+O0013216,C01911,P0044,Dott. Greca Moschino,Damaged,0.00
+O0006726,C01132,P0003,Lana Boddaugh-Peeters,Changed Mind,0.00
+O0005196,C02484,P0146,Sancho Muro Morell,Changed Mind,0.00
+O0000519,C01509,P0117,LuÃ­s Monteiro,Damaged,849.67
+O0000440,C02188,P0148,Herr Mato Segebahn B.Sc.,Wrong Item,510.92
+O0002862,C00578,P0072,VitÃ³ria Nascimento,Changed Mind,0.00
+O0011145,C00159,P0002,Laurie Brown,Wrong Item,0.00
+O0011286,C02262,P0141,Greca Pascarella,Changed Mind,0.00
+O0012573,C00735,P0083,Siem de Jager,Wrong Item,0.00
+O0014382,C01321,P0042,Jayden de Leeuw,Quality Issue,0.00
+O0009939,C02003,P0070,Stephanie Metz-Meyer,Late Delivery,0.00
+O0014482,C00185,P0151,Mauro Tanzini,Wrong Item,0.00
+O0008383,C01768,P0116,Nedda Peruzzi,Quality Issue,0.00
+O0010110,C00919,P0063,Lucho Carbonell,Quality Issue,0.00
+O0002381,C00842,P0101,Mr Gerard Nicholls,Changed Mind,0.00
+O0000028,C00451,P0091,Jacques Meunier,Wrong Item,300.80
+O0011627,C01979,P0008,Sarita Eulalia Marcos Zorrilla,Wrong Item,0.00
+O0006956,C02022,P0197,Melanie Diaz,Wrong Item,0.00
+O0000903,C02036,P0109,HonorÃ© Moreno,Late Delivery,119.29
+O0005036,C00452,P0011,Paca Riba GabaldÃ³n,Wrong Item,0.00
+O0004852,C00038,P0239,Stanley Parsons,Changed Mind,0.00
+O0013790,C00942,P0126,Luc Wagner du Collet,Damaged,0.00
+O0002609,C01874,P0019,Fernando Borges-Garcia,Wrong Item,0.00
+O0011966,C01252,P0114,Kayla Miles,Damaged,0.00
+O0009233,C01359,P0055,Lara da Rodrigues,Late Delivery,0.00
+O0012194,C02368,P0089,Wayne Sykes,Changed Mind,0.00
+O0002532,C01579,P0020,Frau Nicole Scholz B.Sc.,Size/Incompatibility,0.00
+O0003703,C00019,P0138,Alex Bouthoorn-van Maasgouw,Changed Mind,0.00
+O0012849,C01329,P0103,Corinne Hamon,Quality Issue,0.00
+O0002110,C01890,P0131,Mr Carl Hodgson,Late Delivery,0.00
+O0011414,C01648,P0024,Jolijn Kuipers-Gepa van BourgondiÃ«,Damaged,0.00
+O0006221,C01059,P0133,Basilio Guitart Abella,Size/Incompatibility,0.00
+O0002345,C01256,P0232,Kaylee van Dommelen-Huijben,Size/Incompatibility,0.00
+O0014666,C00444,P0123,Teobaldo Barrera RincÃ³n,Changed Mind,0.00
+O0007884,C01215,P0105,Larissa do Leal,Size/Incompatibility,0.00
+O0011319,C01969,P0007,Evie van Gemert,Wrong Item,0.00
+O0008086,C00846,P0017,Janne van Ooste,Wrong Item,0.00
+O0002413,C01227,P0225,Jari van der Noot,Wrong Item,0.00
+O0012927,C01556,P0103,Vassilios SpieÃŸ,Damaged,0.00
+O0001062,C02430,P0082,LuÃ­s Guerrero,Damaged,0.00
+O0006587,C00744,P0138,Ariana Fonseca,Wrong Item,0.00
+O0002716,C00667,P0173,Michelle Chevallier,Quality Issue,0.00
+O0014875,C02436,P0175,Mr Sam Wilkinson,Changed Mind,0.00
+O0007096,C00561,P0105,Nova van Ghoerle,Size/Incompatibility,0.00
+O0005385,C00868,P0238,Ã‰douard-Paul Rodrigues,Size/Incompatibility,0.00
+O0012133,C00792,P0023,Aiden Thomas,Quality Issue,0.00
+O0003509,C01126,P0177,Matteo Albers,Wrong Item,0.00
+O0011989,C00009,P0066,Adamo Gagliano,Damaged,0.00
+O0005338,C00348,P0154,Ãris Pinto,Quality Issue,0.00
+O0009296,C01297,P0145,Dott. Coluccio Pistoletto,Size/Incompatibility,0.00
+O0005222,C00860,P0143,David George,Damaged,0.00
+O0007991,C01599,P0190,Todd Hansen,Wrong Item,0.00
+O0006791,C01181,P0005,Dott. Gianfranco Gadda,Damaged,0.00
+O0003144,C00701,P0014,Philippine-Ã‰dith Mary,Late Delivery,0.00
+O0014720,C02012,P0060,InÃ¨s de la Hoarau,Wrong Item,0.00
+O0005466,C02347,P0089,Univ.Prof. Solveig Heydrich B.A.,Quality Issue,0.00
+O0003861,C02257,P0135,Violeta Alves-Macedo,Late Delivery,0.00
+O0005454,C00306,P0200,Nico Roncalli-Gentilini,Damaged,0.00
+O0008958,C01045,P0235,Jasmine Bradley,Late Delivery,0.00
+O0014158,C01561,P0002,Inaya van Es,Wrong Item,0.00
+O0002013,C02012,P0050,InÃ¨s de la Hoarau,Quality Issue,0.00
+O0005864,C01040,P0098,Willem Mathol,Quality Issue,0.00
+O0006843,C00565,P0225,Emigdio Carranza AlcalÃ¡,Changed Mind,0.00
+O0000124,C02460,P0081,Alain Olivier,Wrong Item,2861.15
+O0011563,C01660,P0227,Melanie Yang,Damaged,0.00
+O0010658,C01268,P0215,Prof. RenÃ© Hein,Quality Issue,0.00
+O0002933,C01822,P0234,Antony Smith,Damaged,0.00
+O0012407,C02218,P0236,Michela Maccanelli,Quality Issue,0.00
+O0011263,C00206,P0017,Dott. Raffaellino Barcella,Quality Issue,0.00
+O0008125,C01818,P0171,Ariadna del Almansa,Wrong Item,0.00
+O0000274,C00669,P0186,Elizabeth Verharen,Damaged,886.63
+O0003563,C00329,P0228,Erdal Eberhardt MBA.,Size/Incompatibility,0.00
+O0003039,C01142,P0099,David Williams,Wrong Item,0.00
+O0003648,C00765,P0222,Stephanie Nelson,Size/Incompatibility,0.00
+O0002630,C00160,P0136,Augustin du Maillet,Wrong Item,0.00
+O0009293,C00761,P0064,RenÃ©e Gaudin,Late Delivery,0.00
+O0005981,C00928,P0213,Ing. Diedrich Hethur B.A.,Size/Incompatibility,0.00
+O0004818,C01101,P0119,MÃ©lanie Borges,Late Delivery,0.00
+O0002610,C00533,P0098,Enzo Amorim,Changed Mind,0.00
+O0011958,C02129,P0130,Coluccio Monteverdi,Changed Mind,0.00
+O0004851,C01372,P0012,Glen Hall-Ellis,Wrong Item,0.00
+O0003647,C00664,P0098,GÃ©rard-Thierry Charrier,Damaged,0.00
+O0014699,C02212,P0153,Dr Harry Marshall,Late Delivery,0.00
+O0004631,C01101,P0131,MÃ©lanie Borges,Quality Issue,0.00
+O0008226,C00521,P0246,Amanda Gonzalez,Late Delivery,0.00
+O0014041,C02461,P0068,Thibaut Robin,Size/Incompatibility,0.00
+O0010307,C01024,P0199,Angela Phillips,Quality Issue,0.00
+O0010729,C01417,P0193,Brian Curtis,Late Delivery,0.00
+O0010735,C01969,P0224,Evie van Gemert,Changed Mind,0.00
+O0005577,C00016,P0154,Alphonse Ferreira,Quality Issue,0.00
+O0011258,C00086,P0202,Nayara PallarÃ¨s Trillo,Changed Mind,0.00
+O0006128,C00715,P0176,JuliÃ¡n Atilio GÃ¡lvez Posada,Changed Mind,0.00
+O0002754,C01194,P0055,Bradley Griffin,Wrong Item,0.00
+O0000020,C00980,P0215,Sonia Nitto,Wrong Item,450.33
+O0009675,C02348,P0229,Victor Lehmann B.A.,Damaged,0.00
+O0013918,C02176,P0005,Guy-Alphonse Vasseur,Wrong Item,0.00
+O0008680,C00165,P0073,Ã‰milie Salmon,Damaged,0.00
+O0013867,C01157,P0215,Romy den Teuling,Size/Incompatibility,0.00
+O0002361,C01707,P0192,AsunciÃ³n Ignacia Losa Carrasco,Changed Mind,0.00
+O0006144,C02496,P0098,Meghan Bryant,Late Delivery,0.00
+O0007912,C02264,P0086,Chema PatiÃ±o,Size/Incompatibility,0.00
+O0011980,C01457,P0221,Dale Grant,Wrong Item,0.00
+O0014999,C00277,P0135,Martyn Craig,Size/Incompatibility,0.00
+O0001804,C01157,P0030,Romy den Teuling,Late Delivery,0.00
+O0008288,C01969,P0163,Evie van Gemert,Quality Issue,0.00
+O0000908,C00606,P0214,Diana del Chamorro,Size/Incompatibility,848.12
+O0009239,C01351,P0029,Dr. Willy Seifert B.A.,Quality Issue,0.00
+O0012792,C00913,P0183,AmÃ©lie Maillard,Changed Mind,0.00
+O0010550,C01357,P0170,Robert Picard,Changed Mind,0.00
+O0011299,C02415,P0074,Anneli Lange,Changed Mind,0.00
+O0002086,C00196,P0105,Stan Uittenbosch-Koster,Changed Mind,0.00
+O0011645,C01276,P0097,Leonor Esteves,Quality Issue,0.00
+O0009268,C01598,P0184,Mr Ross Walker,Late Delivery,0.00
+O0002216,C01852,P0227,Joseph-Pierre Vallet,Wrong Item,0.00
+O0001576,C02220,P0014,Anastasie Valette-Bertrand,Changed Mind,0.00
+O0009318,C00174,P0137,Claire Rousset de Boutin,Wrong Item,0.00
+O0011290,C01792,P0038,Chloe Holland,Quality Issue,0.00
+O0010304,C00716,P0082,Boris Maas,Late Delivery,0.00
+O0008410,C02206,P0215,Mason de Heer,Changed Mind,0.00
+O0005533,C02435,P0128,Alicia van Emmelen,Size/Incompatibility,0.00
+O0001248,C01609,P0192,Puccio Ferrante-Beffa,Size/Incompatibility,0.00
+O0002520,C00320,P0076,Edelbert Kruschwitz,Quality Issue,0.00
+O0007299,C00862,P0145,Nathan Rodriguez,Damaged,0.00
+O0007582,C01802,P0233,Boris Wipstrik,Quality Issue,0.00
+O0005624,C02230,P0093,Dr June Edwards,Damaged,0.00
+O0003289,C00297,P0108,Niek van der Veen,Damaged,0.00
+O0003323,C02355,P0111,Dora Stiebitz,Damaged,0.00
+O0013579,C01467,P0203,Tatiana da Barbosa,Size/Incompatibility,0.00
+O0011283,C00138,P0172,Mads Karels,Damaged,0.00
+O0012850,C01032,P0179,Herr Sylvester Ehlert B.Sc.,Damaged,0.00
+O0009863,C01220,P0109,Elisabet Zamora Granados,Size/Incompatibility,0.00
+O0006833,C00792,P0179,Aiden Thomas,Wrong Item,0.00
+O0005091,C01327,P0026,Amador Lozano-SanmartÃ­n,Changed Mind,0.00
+O0009188,C00014,P0146,AnaÃ¯s Boulay Le Meyer,Quality Issue,0.00
+O0012388,C01255,P0188,Micael Teixeira,Quality Issue,0.00
+O0011387,C01655,P0228,Liliana Federico-Casini,Late Delivery,0.00
+O0000609,C00066,P0097,Ismael RÃ­o Mayo,Quality Issue,1020.04
+O0006349,C00504,P0222,Lucas Matias,Changed Mind,0.00
+O0013982,C00097,P0087,Herr Horst-Peter Geisler B.Eng.,Quality Issue,0.00
+O0012472,C01913,P0178,Nicholas Smith,Wrong Item,0.00
+O0012826,C01926,P0157,Corina Schottin,Size/Incompatibility,0.00
+O0003479,C01640,P0126,Cristina Serraglio,Quality Issue,0.00
+O0012513,C00769,P0171,Dorita Marquez-Alcalde,Changed Mind,0.00
+O0000219,C01993,P0086,Rosario Stein,Quality Issue,426.10
+O0005490,C01394,P0244,Bradley Parker,Quality Issue,0.00
+O0010634,C01238,P0231,Cory Cox,Size/Incompatibility,0.00
+O0010977,C02431,P0207,Diane Perrot,Changed Mind,0.00
+O0008371,C00839,P0113,Apolonia Crespi Cadenas,Wrong Item,0.00
+O0013277,C00003,P0018,Maxi del Solsona,Changed Mind,0.00
+O0000328,C00691,P0084,Lorraine Delannoy,Damaged,297.21
+O0011455,C00142,P0227,Auguste Poulain de Bouvet,Changed Mind,0.00
+O0012348,C01801,P0170,Ben van Haarlem,Quality Issue,0.00
+O0007637,C01913,P0139,Nicholas Smith,Wrong Item,0.00
+O0003949,C00560,P0035,ConstanÃ§a Ferreira,Wrong Item,0.00
+O0005636,C00254,P0031,Adriana Mendes,Changed Mind,0.00
+O0008673,C02024,P0072,AimÃ© de la GÃ©rard,Late Delivery,0.00
+O0002158,C00821,P0041,Lindsey Galijn-Strik,Changed Mind,0.00
+O0006293,C01890,P0180,Mr Carl Hodgson,Late Delivery,0.00
+O0008512,C01174,P0245,Piergiuseppe Bonolis,Changed Mind,0.00
+O0014555,C00631,P0128,William Launay,Quality Issue,0.00
+O0012754,C00730,P0146,Bradley Verhagen-Frankhuizen,Quality Issue,0.00
+O0005951,C00832,P0147,Cornelia Lips,Quality Issue,0.00
+O0001770,C00421,P0065,Lorraine Chauvet,Size/Incompatibility,0.00
+O0012318,C01075,P0206,Sig. Amadeo Stradivari,Quality Issue,0.00
+O0009662,C01754,P0217,Marcelle Couturier,Quality Issue,0.00
+O0003964,C00841,P0081,Adele Ferrante,Damaged,0.00
+O0013204,C00563,P0045,Fulvio Ferrazzi,Changed Mind,0.00
+O0009020,C00800,P0167,SebastiÃ£o Paiva,Changed Mind,0.00
+O0002272,C00523,P0040,Margaux Mercier,Damaged,0.00
+O0005764,C00889,P0151,Matias Pinto-Fernandes,Damaged,0.00
+O0006890,C01645,P0075,Denis Valente,Changed Mind,0.00
+O0013121,C02277,P0041,Ã‰dith Seguin,Wrong Item,0.00
+O0009680,C00529,P0032,Leigh Ball,Damaged,0.00
+O0009213,C02451,P0079,Katy Walker,Size/Incompatibility,0.00
+O0003711,C00629,P0082,Corinne LabbÃ© de la Sauvage,Quality Issue,0.00
+O0004541,C02121,P0005,Manon Albert,Size/Incompatibility,0.00
+O0005810,C00336,P0113,Yfke van Noordeloos-de Graaf,Damaged,0.00
+O0001124,C01443,P0053,NoÃ«l-Alain Regnier,Size/Incompatibility,0.00
+O0012581,C00773,P0071,Justin Barnes,Changed Mind,0.00
+O0001324,C00387,P0157,Nazaret del Franch,Late Delivery,0.00
+O0008890,C01636,P0043,Isabelle JÃ¤kel B.Eng.,Changed Mind,0.00
+O0013606,C02384,P0047,HansjÃ¶rg Trubin B.Eng.,Changed Mind,0.00
+O0012358,C00925,P0001,Gilberto Arce Iglesia,Size/Incompatibility,0.00
+O0006148,C00361,P0109,Ornella Angiolello,Late Delivery,0.00
+O0007904,C00835,P0245,Calogero Pagliaro,Wrong Item,0.00
+O0010890,C00260,P0116,Julien du Lecoq,Damaged,0.00
+O0003121,C00637,P0061,Nuria Sainz Vall,Size/Incompatibility,0.00
+O0000189,C02365,P0164,Benjamin Ruiz,Wrong Item,684.17
+O0014922,C01474,P0108,Primitivo Sola Pedro,Wrong Item,0.00
+O0007498,C01853,P0049,Paige Good,Size/Incompatibility,0.00
+O0014360,C00136,P0061,Dirk Rosemann,Quality Issue,0.00
+O0005475,C00686,P0115,Baccio Navarria-Jacuzzi,Wrong Item,0.00
+O0006649,C02296,P0042,Dinis Fonseca,Changed Mind,0.00
+O0004203,C02059,P0072,Emily Martin,Wrong Item,0.00
+O0004234,C01243,P0072,Vigo Heere-Arts,Wrong Item,0.00
+O0012205,C00778,P0153,Amanda Brugnaro,Size/Incompatibility,0.00
+O0013436,C01505,P0019,Mario Disdero-Gabrieli,Quality Issue,0.00
+O0003215,C01764,P0247,Nair Paiva,Damaged,0.00
+O0008185,C00404,P0132,Jeffrey Smith,Changed Mind,0.00
+O0002677,C02408,P0205,Edda Speer,Late Delivery,0.00
+O0010491,C00724,P0036,Jane Norris,Changed Mind,0.00
+O0004041,C00092,P0057,Levi Hanegraaff,Wrong Item,0.00
+O0013030,C01465,P0028,Ben Smeets,Damaged,0.00
+O0006897,C00107,P0125,Anita-Lorena Pereira,Size/Incompatibility,0.00
+O0010753,C02467,P0186,Jordana GalvÃ¡n CarreÃ±o,Quality Issue,0.00
+O0002326,C00745,P0037,Tatiana Verga-Renier,Quality Issue,0.00
+O0000374,C00877,P0209,Natalja FÃ¶rster-Mangold,Changed Mind,545.33
+O0004830,C01821,P0245,Violeta de Rivas,Size/Incompatibility,0.00
+O0002316,C02105,P0012,Gregory Hart,Wrong Item,0.00
+O0003356,C02143,P0246,Joan Trujillo Lerma,Damaged,0.00
+O0009319,C01243,P0045,Vigo Heere-Arts,Damaged,0.00
+O0002502,C00694,P0056,Valerie van Luyssel,Late Delivery,0.00
+O0010156,C01842,P0225,Sophia Comisso,Size/Incompatibility,0.00
+O0012983,C00422,P0178,Elif Rust,Wrong Item,0.00
+O0007804,C00865,P0094,ConstanÃ§a-InÃªs AssunÃ§Ã£o,Wrong Item,0.00
+O0003257,C01517,P0207,Laurence-Marianne Gomez,Damaged,0.00
+O0011218,C02055,P0235,Alessio Gargallo-Collina,Quality Issue,0.00
+O0007361,C00239,P0120,Jason Owens,Wrong Item,0.00
+O0008564,C00049,P0011,Susanne Fleury,Wrong Item,0.00
+O0002770,C00957,P0006,Samuel Janssens,Quality Issue,0.00
+O0004831,C02166,P0004,Mauro Ottino,Quality Issue,0.00
+O0003166,C02419,P0213,Melissa Ricci-Salandra,Quality Issue,0.00
+O0005345,C02334,P0219,Amanda Bryan,Damaged,0.00
+O0005404,C02384,P0084,HansjÃ¶rg Trubin B.Eng.,Late Delivery,0.00
+O0007786,C00956,P0155,Margot Le Baudry,Late Delivery,0.00
+O0006988,C01191,P0118,Fernando Figueras,Quality Issue,0.00
+O0003858,C01915,P0008,Mr Jeffrey Evans,Changed Mind,0.00
+O0014495,C00729,P0200,Catrin Freudenberger,Damaged,0.00
+O0005660,C00841,P0239,Adele Ferrante,Size/Incompatibility,0.00
+O0004047,C02020,P0173,Adelaida Barranco,Changed Mind,0.00
+O0001088,C00620,P0246,Margarida Guerreiro,Wrong Item,0.00
+O0009744,C01172,P0015,Thomas Edwards,Wrong Item,0.00
+O0004217,C01855,P0016,Lucrezia Chiaramonte,Quality Issue,0.00
+O0009567,C00132,P0196,Timothy Cook-Charlton,Quality Issue,0.00
+O0013077,C02037,P0214,Giuliana Zaccardo,Changed Mind,0.00
+O0007727,C00929,P0058,Thibaut Lenoir,Wrong Item,0.00
+O0014223,C01689,P0147,Margarida Marques,Quality Issue,0.00
+O0004004,C02205,P0011,Amedeo Ostinelli,Quality Issue,0.00
+O0001548,C02412,P0032,Bianca Garcia,Changed Mind,0.00
+O0005082,C02438,P0235,Eusebia de Figuerola,Wrong Item,0.00
+O0006492,C00001,P0143,Mr David Davies,Quality Issue,0.00
+O0007634,C02154,P0147,Kayleigh Clarke-Clayton,Damaged,0.00
+O0001226,C00357,P0217,Tracey Bradshaw-Richards,Damaged,0.00
+O0001359,C02365,P0108,Benjamin Ruiz,Size/Incompatibility,0.00
+O0003209,C02440,P0246,Andrea Rodriguez,Changed Mind,0.00
+O0001721,C00873,P0037,Arthur Scott,Wrong Item,0.00
+O0008301,C00742,P0165,Leigh Bennett,Late Delivery,0.00
+O0011008,C00198,P0101,Ricky Thompson,Quality Issue,0.00
+O0010708,C01058,P0171,Univ.Prof. Fabienne Textor B.A.,Damaged,0.00
+O0009606,C01369,P0115,Susanne du Faivre,Wrong Item,0.00
+O0009249,C02000,P0006,StÃ©phane Lenoir,Wrong Item,0.00
+O0004991,C00690,P0122,Rebecca Douglas,Changed Mind,0.00
+O0010857,C00321,P0202,Univ.Prof. Helmtrud Gertz B.A.,Changed Mind,0.00
+O0008355,C00037,P0109,Jayda Jochems,Changed Mind,0.00
+O0000386,C01974,P0238,Leandra del Olmedo,Late Delivery,85.32
+O0014952,C01355,P0043,Margherita Vercelloni,Wrong Item,0.00
+O0005693,C01316,P0128,Sig. Puccio Crespi,Changed Mind,0.00
+O0009823,C00401,P0171,Philip Turner,Quality Issue,0.00
+O0008461,C00752,P0133,Xavier Barros,Changed Mind,0.00
+O0002022,C02020,P0186,Adelaida Barranco,Changed Mind,0.00
+O0010363,C02462,P0204,Timothy Chang,Damaged,0.00
+O0000312,C02014,P0011,Mrs Teresa Kirby,Changed Mind,2071.88
+O0005901,C02051,P0112,Luana Correia,Quality Issue,0.00
+O0008884,C01069,P0116,Aylin van Veen,Wrong Item,0.00
+O0011000,C01742,P0019,Roland Sauvage,Damaged,0.00
+O0011251,C00448,P0145,Collin Thomas,Late Delivery,0.00
+O0013538,C00221,P0244,Henri Dehmel B.Sc.,Wrong Item,0.00
+O0010135,C00816,P0164,Guglielmo Mazzeo,Quality Issue,0.00
+O0013523,C02395,P0052,Herr Magnus Franke B.A.,Wrong Item,0.00
+O0007525,C01013,P0133,Alexandre Matos,Late Delivery,0.00
+O0003847,C01312,P0178,Victoria Begum,Size/Incompatibility,0.00
+O0011913,C02309,P0104,Chuy Guerra Barreda,Changed Mind,0.00
+O0000931,C00408,P0223,Dominique Dos Santos,Late Delivery,4023.67
+O0008002,C01418,P0249,Hugo Sagnelli,Quality Issue,0.00
+O0007146,C01540,P0169,Harry Dickinson,Changed Mind,0.00
+O0010570,C00223,P0191,Roberto Cabrero Puente,Wrong Item,0.00
+O0002821,C01111,P0127,Azahar del Arnaiz,Wrong Item,0.00
+O0002232,C00171,P0144,Guillaume Riou,Changed Mind,0.00
+O0014527,C01519,P0143,Michael Wade,Quality Issue,0.00
+O0013621,C01886,P0120,Stewart Manning-Bartlett,Damaged,0.00
+O0011298,C01130,P0065,Geronimo Tosi-Jacuzzi,Damaged,0.00
+O0000151,C01018,P0162,Prof. Monika FrÃ¶hlich B.Sc.,Wrong Item,404.66
+O0011671,C01568,P0249,Luuk Sire,Size/Incompatibility,0.00
+O0013421,C00860,P0073,David George,Damaged,0.00
+O0008115,C01602,P0106,Angelina Renzi,Quality Issue,0.00
+O0009913,C00159,P0212,Laurie Brown,Wrong Item,0.00
+O0001351,C01690,P0110,VÃ­tor Sousa,Quality Issue,0.00
+O0014272,C02173,P0009,Ariel Fonseca ExpÃ³sito,Damaged,0.00
+O0003106,C00578,P0024,VitÃ³ria Nascimento,Changed Mind,0.00
+O0003222,C02424,P0066,Leni Sager B.A.,Quality Issue,0.00
+O0001954,C01316,P0152,Sig. Puccio Crespi,Damaged,0.00
+O0005220,C01618,P0018,AmÃ©lie van den Broek,Late Delivery,0.00
+O0000354,C01257,P0201,Dr. Eveline Hermighausen,Quality Issue,754.45
+O0002681,C01611,P0030,Jens van Dooren,Wrong Item,0.00
+O0012190,C01008,P0020,Arthur Masse,Quality Issue,0.00
+O0013164,C00764,P0093,Lena van Velthoven-Claesner,Damaged,0.00
+O0006181,C02186,P0198,Sean Pearce-Austin,Size/Incompatibility,0.00
+O0008099,C01868,P0218,Adora Tirado Maza,Size/Incompatibility,0.00
+O0001715,C00475,P0169,Matthew Frey,Quality Issue,0.00
+O0014039,C01973,P0237,Vinko Roht-Jessel,Quality Issue,0.00
+O0010444,C00073,P0024,Gino Druso,Size/Incompatibility,0.00
+O0009921,C01889,P0159,Dr Naomi Davies,Quality Issue,0.00
+O0013445,C00532,P0178,AmÃ©rico Duque Francisco,Size/Incompatibility,0.00
+O0007088,C01124,P0168,Mariano Marconi-Onisto,Size/Incompatibility,0.00
+O0012630,C01280,P0109,Dott. Giacinto Pisacane,Changed Mind,0.00
+O0014811,C00728,P0121,Victoria Norton,Quality Issue,0.00
+O0010288,C00018,P0135,JosÃ©phine Dubois,Size/Incompatibility,0.00
+O0000015,C02131,P0003,Jennifer Rodriguez,Quality Issue,1005.24
+O0013468,C01573,P0161,Raissa Wagner,Late Delivery,0.00
+O0011875,C00351,P0224,Mark Kent,Damaged,0.00
+O0012389,C00988,P0011,Karlijn van Bovenen-Rek,Wrong Item,0.00
+O0000534,C02087,P0246,Dipl.-Ing. Fridolin KÃ¼hnert MBA.,Changed Mind,952.05
+O0007529,C02454,P0028,FrÃ©dÃ©ric Rey,Late Delivery,0.00
+O0002454,C01332,P0199,Mila Gellemeyer,Late Delivery,0.00
+O0003208,C01653,P0037,Kevin Romero,Quality Issue,0.00
+O0008048,C00899,P0141,Thierry Henry,Size/Incompatibility,0.00
+O0004334,C00461,P0216,Alix Guyot du Imbert,Late Delivery,0.00
+O0006460,C02486,P0196,Sole Sauli-Scarponi,Quality Issue,0.00
+O0003680,C01178,P0195,Nicole Jourdan-Boucher,Damaged,0.00
+O0001744,C01766,P0150,Severino Sastre OlivÃ©,Wrong Item,0.00
+O0004672,C00176,P0188,Richard King,Changed Mind,0.00
+O0008296,C01790,P0195,Maggie Laporte,Late Delivery,0.00
+O0003367,C01441,P0033,Guy Martineau,Damaged,0.00
+O0005364,C00152,P0048,Jill Johnson,Late Delivery,0.00
+O0004951,C00511,P0129,Camilla Battaglia,Late Delivery,0.00
+O0013071,C00829,P0025,Mrs Heather Collins,Wrong Item,0.00
+O0009555,C00076,P0224,Antoine Guibert,Wrong Item,0.00
+O0000569,C00926,P0162,Iara Garcia,Changed Mind,744.94
+O0010541,C01170,P0114,Matias Branco-Andrade,Late Delivery,0.00
+O0000032,C01629,P0048,Kelly Matias,Damaged,1461.34
+O0012468,C00852,P0241,Judith Hall,Late Delivery,0.00
+O0000122,C00215,P0100,Raffaella Cimini,Quality Issue,14.63
+O0002817,C01704,P0181,Mara Abreu-Matias,Changed Mind,0.00
+O0012426,C02190,P0018,Dr. Claudia Schenk,Late Delivery,0.00
+O0001471,C02141,P0190,JÃ©rÃ´me Ribeiro,Size/Incompatibility,0.00
+O0014172,C00828,P0172,Isabela Azevedo,Size/Incompatibility,0.00
+O0006211,C00985,P0231,Dawn Alexander,Damaged,0.00
+O0013667,C00540,P0044,JosÃ© Mari Vila Morales,Changed Mind,0.00
+O0012059,C01876,P0051,Emmanuel Ollivier,Size/Incompatibility,0.00
+O0012515,C01071,P0199,Matteo Turchetta,Quality Issue,0.00
+O0000928,C00462,P0041,Miss Marion Holland,Changed Mind,169.24
+O0000361,C01788,P0192,Michael Graves,Damaged,2226.49
+O0014002,C00730,P0085,Bradley Verhagen-Frankhuizen,Damaged,0.00
+O0014608,C00863,P0027,Paco BorrÃ¡s AlarcÃ³n,Damaged,0.00
+O0010552,C00304,P0199,Madalena Domingues,Late Delivery,0.00
+O0000733,C01419,P0072,Carlota-Renata Fernandes,Quality Issue,428.83
+O0002814,C00730,P0122,Bradley Verhagen-Frankhuizen,Size/Incompatibility,0.00
+O0002985,C02492,P0115,Ana Garcia,Changed Mind,0.00
+O0009245,C01707,P0129,AsunciÃ³n Ignacia Losa Carrasco,Damaged,0.00
+O0000080,C00930,P0149,Prof. Hiltrud SÃ¶lzer B.Sc.,Quality Issue,561.96
+O0003821,C01150,P0021,Carina Colom Guardiola,Quality Issue,0.00
+O0002335,C02217,P0230,Viridiana Luzi,Size/Incompatibility,0.00
+O0000411,C00412,P0110,Maryse-PÃ©nÃ©lope Bazin,Quality Issue,1281.74
+O0008122,C02426,P0001,Autumn Hernandez,Wrong Item,0.00
+O0004266,C00622,P0030,Franjo Bolnbach B.A.,Quality Issue,0.00
+O0012015,C00845,P0210,Petra Cardoso,Wrong Item,0.00
+O0003523,C01839,P0105,Elisa de Benavides,Late Delivery,0.00
+O0005889,C00256,P0122,Jeffery Watts,Quality Issue,0.00
+O0003997,C02321,P0033,GerÃ³nimo Berto Torrens Escamilla,Quality Issue,0.00
+O0002499,C02229,P0217,Hajo Dietz,Late Delivery,0.00
+O0004194,C01029,P0234,Else Hamann,Quality Issue,0.00
+O0001748,C00773,P0178,Justin Barnes,Changed Mind,0.00
+O0007551,C00955,P0209,Trevor Payne,Wrong Item,0.00
+O0010165,C00360,P0116,Edgar do Matos,Wrong Item,0.00
+O0003059,C01642,P0236,Auguste Jacques,Changed Mind,0.00
+O0009218,C01263,P0080,Resi SchÃ¼ler,Damaged,0.00
+O0006157,C01542,P0073,Victor Cabezas Viana,Damaged,0.00
+O0009150,C00303,P0149,Joseph Martin,Changed Mind,0.00
+O0011195,C01942,P0046,Gail Meadows,Size/Incompatibility,0.00
+O0004128,C00982,P0126,Jennifer Wigman,Wrong Item,0.00
+O0013797,C01747,P0034,Mirco Dietz,Wrong Item,0.00
+O0009286,C01775,P0150,Scott Bull,Damaged,0.00
+O0009490,C01298,P0219,Vasco Abreu,Wrong Item,0.00
+O0000102,C00533,P0045,Enzo Amorim,Changed Mind,704.04
+O0002120,C00951,P0153,Brian LourenÃ§o,Size/Incompatibility,0.00
+O0011060,C01213,P0151,Lorraine Maury,Damaged,0.00
+O0013675,C01778,P0147,Gabriel del MontalbÃ¡n,Wrong Item,0.00
+O0008359,C02228,P0224,Wout Bosman,Wrong Item,0.00
+O0007820,C01551,P0052,Lucy Vertooren-Verhaar,Quality Issue,0.00
+O0003380,C01532,P0104,Nermin HÃ¤nel,Damaged,0.00
+O0004102,C01533,P0034,Katie Lewis,Changed Mind,0.00
+O0004468,C00182,P0214,Brandon Griffin,Quality Issue,0.00
+O0005829,C02390,P0175,Denis Maillot,Quality Issue,0.00
+O0013145,C01988,P0185,Keano van Tours-van den Berg,Damaged,0.00
+O0000281,C02415,P0123,Anneli Lange,Size/Incompatibility,2364.61
+O0009734,C00934,P0074,Lilia Cabrero RamÃ³n,Damaged,0.00
+O0012353,C02070,P0181,Eduardo Antunes,Damaged,0.00
+O0002100,C01744,P0116,Victor Persijn-Boogaerts,Quality Issue,0.00
+O0003612,C01443,P0058,NoÃ«l-Alain Regnier,Quality Issue,0.00
+O0011391,C02176,P0215,Guy-Alphonse Vasseur,Changed Mind,0.00
+O0011777,C02028,P0093,Joaquim da Barros,Quality Issue,0.00
+O0002302,C01666,P0087,Kerry Barnett,Quality Issue,0.00
+O0003116,C01143,P0181,Francis Wright,Wrong Item,0.00
+O0011375,C01654,P0085,Dr Angela Ward,Changed Mind,0.00
+O0004337,C01741,P0079,Anette Gutknecht,Wrong Item,0.00
+O0009086,C01392,P0138,Leocadia Feliciana Mur PeÃ±alver,Size/Incompatibility,0.00
+O0001227,C02410,P0158,Milo Veenendaal,Size/Incompatibility,0.00
+O0001723,C00630,P0071,SalomÃ³n MartÃ­n CaÃ±ete,Quality Issue,0.00
+O0005788,C00990,P0120,Paul Georges-Joseph,Changed Mind,0.00
+O0008285,C01102,P0118,Raymond Patel,Size/Incompatibility,0.00
+O0003078,C00845,P0183,Petra Cardoso,Wrong Item,0.00
+O0011074,C00087,P0079,Lazzaro Pareto,Quality Issue,0.00
+O0009482,C01996,P0130,Timoteo PÃ¡ez Quesada,Wrong Item,0.00
+O0009515,C01028,P0167,Mary Decker,Wrong Item,0.00
+O0001870,C00385,P0130,Arnaldo Bataglia,Changed Mind,0.00
+O0000103,C02089,P0225,Dr Amelia Davies,Size/Incompatibility,4396.61
+O0001731,C00244,P0249,Gabriel Melo,Quality Issue,0.00
+O0008745,C01941,P0208,Antoine Julien-Lemonnier,Damaged,0.00
+O0005099,C01810,P0147,William Kirby,Size/Incompatibility,0.00
+O0007773,C01029,P0023,Else Hamann,Damaged,0.00
+O0008823,C02098,P0221,Michael Hernandez,Wrong Item,0.00
+O0006713,C00363,P0169,Elmo Vendetti,Late Delivery,0.00
+O0004890,C00249,P0009,Ramona Puig SantamarÃ­a,Quality Issue,0.00
+O0003036,C01443,P0165,NoÃ«l-Alain Regnier,Changed Mind,0.00
+O0010695,C00153,P0149,Margarida de Leal,Changed Mind,0.00
+O0013793,C01221,P0192,Georges Olivier de Duhamel,Quality Issue,0.00
+O0013863,C00528,P0138,Amber Schakelaar,Quality Issue,0.00
+O0000456,C00879,P0058,ChloÃ« van Duivenvoorde,Damaged,853.59
+O0009141,C00252,P0246,WÃ¡lter Marino GimÃ©nez Ledesma,Wrong Item,0.00
