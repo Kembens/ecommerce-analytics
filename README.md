@@ -102,9 +102,12 @@ The video presents the interactive Power BI dashboard, relational data model, SQ
 
 ## Synthetic Data Note
 
-All datasets were generated as synthetic but realistic portfolio data, with international diversity, fictional names, varied cities and regions, and cross-table ID consistency.
+## Project Demonstration
 
-No real personal data is used in the original synthetic datasets.
+[Download the E-Commerce Analytics demonstration video](./E-Commerce-GitHub.mp4?raw=true)
+
+The video demonstrates the interactive Power BI dashboard, relational data model, SQL queries, and Python analysis.
+
 
 ## Project Status
 
